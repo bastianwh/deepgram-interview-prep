@@ -1,0 +1,130 @@
+Title: Giving a Voice to AI Agents: Scott Stephenson, CEO, Deepgram
+
+[Speaker 0] Hey,
+[Speaker 0] everybody. If you don't know about Deepgram, Deepgram is a company that does
+[Speaker 0] audio AI.
+[Speaker 0] So we've been around for nine years now.
+[Speaker 0] So ancient and AI years.
+[Speaker 0] But we we brought end to end deep learning to
+[Speaker 0] speech recognition,
+[Speaker 0] and our most recent product is a TTS product that we released back in December.
+[Speaker 0] And so you can use our API
+[Speaker 0] on prem. You can use it in the cloud. You can
+[Speaker 0] adapt models to a specific acoustic environment. I just came from a drive through that has all sorts of crazy things happening in it, like cars running and Amazon trucks backing up and all of that. And we, like, automatically adapt models for that kind of thing, etcetera.
+[Speaker 0] So anyway, if if if you don't know about us, that's what we do. Also, we're a research led company.
+[Speaker 0] So what that means is we
+[Speaker 0] figure out fundamental things through our research team, and then we bring them to,
+[Speaker 0] the market as soon as possible through our product team.
+[Speaker 0] So,
+[Speaker 0] yeah, it's it's, everything is moving at breakneck speed, but a lot of the things that
+[Speaker 0] folks enjoy now with, like, really fast, accurate, real time speech recognition,
+[Speaker 0] if you have any devices
+[Speaker 0] out there I was just talking with the founder a couple minutes ago.
+[Speaker 0] Most of them use Deepgram behind the scenes. So just
+[Speaker 0] that's that's who we are.
+[Speaker 0] And
+[Speaker 0] we help companies build truly conversational
+[Speaker 0] experiences.
+[Speaker 0] And the bar that we set for ourselves and we set from the beginning,
+[Speaker 0] but it takes a long time to get there, is what can a human do? And we ask this all the time in our product meetings, etcetera, and our research team.
+[Speaker 0] And that helps guide us toward,
+[Speaker 0] what's possible.
+[Speaker 0] Because neural networks really do work in a way that is similar to a human. They can learn by example, etcetera. And so you have to think about how can we formulate,
+[Speaker 0] this problem
+[Speaker 0] in a way that, this this machine can actually learn from it. And so we spend all of our all of our time thinking that way.
+[Speaker 0] And, so arguments about, like, how many neurons does it have? Is it equivalent to a mouse or a cat or a person or whatever? We're talking about that kind of thing all the time.
+[Speaker 0] And it's amazing to see the progress that has happened over the last decade and we're at an amazing time right now.
+[Speaker 0] So
+[Speaker 0] one thing to keep in mind is that there was like a previous version of Voice AI and it was kinda,
+[Speaker 0] you know, voice AI one point o. Think Siri, think things like that where it was slow, it wasn't super accurate,
+[Speaker 0] there wasn't really a real time feel to it.
+[Speaker 0] And it it you could try to ask it anything but it wouldn't really
+[Speaker 0] it only answer in a very specific domain.
+[Speaker 0] So now with the the next version of voice AI,
+[Speaker 0] there's it's open ended and a lot of what's driving that is LMs. You can put any text into it and depending
+[Speaker 0] on how the model is trained, you can output any text. And so if you're having a
+[Speaker 0] Voice AI conversation,
+[Speaker 0] you can take the audio, turn it using speech to text software, turn it into text, inject it into an LLM model, get text out the other side, and then use a text to speech model in order to
+[Speaker 0] produce audio. And
+[Speaker 0] part of the this now Voice AI two point o is how fast can you do that and and how smart of a way can you do that so that the agent actually, like, does what it's supposed to, and then how expressive does it sound. And so we'll talk about that a little bit, but, you know, this is
+[Speaker 0] the the type of process speech like speech to text to an LLM, I would just internally call that text to text.
+[Speaker 0] Who cares if it's a if it's a transformer model or whatever it is, but you transform speech to text, then text to text, then text to speech, and you keep that loop going.
+[Speaker 0] And
+[Speaker 0] I would say what we're what we're what we're seeing right now, and we we might you know, the folks out there might say there's a big hype cycle, we're at the peak of it or something. I would say, hang on a second. This is more like 1910.
+[Speaker 0] You see you see the first cars in the street or something like that.
+[Speaker 0] Really, it's just a tiny thing that's happening right now, and there's gonna be a massive 100 x, explosion in the next, like, decade. For voice AI, text, etcetera, it's AI is gonna be everywhere. The way I would think about this and, you know, encourage others to think about it this way is there is there is like an agricultural revolution that took like a thousand, two thousand years to happen. Then there is an industrial revolution that took like maybe two hundred fifty, three hundred years to happen. Then there's an information revolution that took like seventy five years to happen. See the trend?
+[Speaker 0] The intelligence revolution is gonna take like twenty five, maybe thirty years to happen. And so if you thought tech companies were fast before, AI companies have to move three times faster.
+[Speaker 0] So anyway, this is how it works today. There's
+[Speaker 0] a
+[Speaker 0] speech to text system. You can see in there, there's an an LLM or a text to text system
+[Speaker 0] and then a text to speech system. And each of these systems works fairly independently,
+[Speaker 0] but the state of the art works very quickly, and they have high efficacy or accuracy.
+[Speaker 0] So speech to text now,
+[Speaker 0] from from even just five or, you know, eight years ago, it used to be maybe seventy five percent accuracy or somewhere around there. Now it's like over 90, and that over 90
+[Speaker 0] really makes a big difference. Also, speech to text used to be maybe
+[Speaker 0] two to five second delay for real time. Now it's like a hundred milliseconds or maybe two hundred milliseconds
+[Speaker 0] with the high accuracy.
+[Speaker 0] And also, you can run it on prem and you can co locate all these services together. Actually, the the founder of Daily, I just saw him roaming around. They just came out with a blog post showing that you can do the entire voice AI round trip conversation in in less than five hundred milliseconds using Deepgram for the speech to text, LAMA for the TTT,
+[Speaker 0] and then Deepgram for the text to speech.
+[Speaker 0] But nevertheless, that's what a human response, and it's between, like, four hundred to six hundred milliseconds in turn taking.
+[Speaker 0] So you can you can do all that here, but there is a piece that's missing, which is
+[Speaker 0] if you
+[Speaker 0] these are all, like I just said, speech to text models, text to text models, text to speech. They're not passing along any context throughout the conversation.
+[Speaker 0] So the
+[Speaker 0] what what this ends up with is a few a few spots that you're like, hang on a second.
+[Speaker 0] It's not really getting exactly what I'm saying.
+[Speaker 0] And maybe that only happens 10% of the interactions or 20% of the interactions. Or what I really mean is, like, 10 or 20 of the turns.
+[Speaker 0] But the way that you combat that is by adding in context.
+[Speaker 0] And so
+[Speaker 0] the that's that's what this this view is right here. It looks like a really subtle change, but instead of there being speech to text models now where it just takes an audio and it puts out text,
+[Speaker 0] it will take an audio and context.
+[Speaker 0] So think promptable, but not necessarily text promptable. It could be promptable with anything. It could be promptable with other audio. It could be promptable with images. It could be promptable with documents.
+[Speaker 0] It could be promptable with the previous turn of the conversation.
+[Speaker 0] But what that gives you is it gives that speech to text model context.
+[Speaker 0] When you send something to a speech to text model right now, it actually has to it's kind of amazing what it's able to do. It knows nothing about the conversation, and then it's just thrown into, like, a basketball game and has to transcribe everything, you know, quickly and and with with just, like, a few seconds of context and then do a really good job.
+[Speaker 0] What happens when you give that model the entire context of the conversation up until that point? It gets way more accurate. But it's not just about the accuracy
+[Speaker 0] because the next step in that is once you once you you can pass that context along,
+[Speaker 0] You can pass the original input context along, but you can also have your speech to text model output context as well. And that can output text that is human readable. It can output audio. It can output images. It can output
+[Speaker 0] just embeddings,
+[Speaker 0] which people are now familiar with. It's like just a vector embedding.
+[Speaker 0] And so that can carry the state of the conversation
+[Speaker 0] throughout the entire thing. I just wanna point out, this is not how systems are built right now. But in the next year, this is how they're going to be built. And this is when things are going to flip into, like, holy shit. This is this feels like human.
+[Speaker 0] And because once that text to text is contextual
+[Speaker 0] from the audio, it knows it's hearing an angry person or a happy person. It knows that the conversation
+[Speaker 0] is flowing quickly or slowly. It knows that there's, you know, light music playing in the background. It knows all this stuff. Right? And so that text to text model can now generate the appropriate response. But it's not just about the text that it generates. It it generates its own context. Right? So it can say to the text to speech model, hey. I need you to say this softly. I need you to say it slowly. You know, I'm speaking very quickly right now. Right? But I need you to say it slowly. I need you to say in an authoritative tone.
+[Speaker 0] You know, that kind of thing. And
+[Speaker 0] then when the text to speech model generates that audio, it will say,
+[Speaker 0] I I tried to generate it this way. I sounded like this. I think I did a good job, etcetera. That's context that's gonna get passed to the next turn in the conversation.
+[Speaker 0] And so all this context is gonna be passed around. We call it contextual AI internally at Deepgram. But this is what the next generation of these models is going to look like, and this is actually the innovation
+[Speaker 0] that's going to make it feel like a human. Because the speed part is taken care of, the accuracy part is taken care of, now it's all about context.
+[Speaker 0] I know there's to preempt any follow-up questions about, like, a a multimodal model or a speech to speech model, sure. Absolutely. It's
+[Speaker 0] you may mold or, like, meld some of these together. You may put them all together. The problem with putting them all together is it's not as controllable.
+[Speaker 0] So we we
+[Speaker 0] are the largest
+[Speaker 0] speech to text API in the world now, but that's mostly because of
+[Speaker 0] businesses using us to power like Spotify, to power food ordering, to power
+[Speaker 0] call centers, and that kind of thing.
+[Speaker 0] And they need controllability
+[Speaker 0] in in what they're doing. So if you just give, like, an open ended prompt to a speech to speech model and just say, like, go to town, not the kind of experience that, like, a bank wants. You know, they want a little more control.
+[Speaker 0] They want to maybe put a whole bunch of compute power in the speech to text to make sure that they get everything precisely right, and then the text to text doesn't actually have to be all that big because they're just doing a few they're they're they're just doing a few things like helping them reset their password or something like that. And then they want the text to speech to be, like, really expressive but, like, calm and only a single voice. And so these are all gonna be kinda compartmentalized
+[Speaker 0] because that brings us to the COGS conversation, the cost of goods sold.
+[Speaker 0] Right now, a lot of people probably feel that. You know, AI is kind of expensive,
+[Speaker 0] but
+[Speaker 0] doesn't have to be if you use the right tools and you use the right services that focus on cost of goods sold. And so
+[Speaker 0] and if you if you choose the right size for each component in the stack.
+[Speaker 0] So
+[Speaker 0] the so in the future, that's what it's going to look like.
+[Speaker 0] I'm trying to hurry through this because I wanna leave room for questions. It's already been, like, fourteen minutes or maybe twelve minutes or so. But
+[Speaker 0] I'll I'll give you just a flash of, like, what the future will look like. But one thing that we're doing as, you know, a platform at Deepgram,
+[Speaker 0] we think, hey. If you if you want if you're doing anything in audio, you should be thinking about Deepgram. Maybe you don't use this for every piece of it, but you should be thinking, hey. If I want low latency real time speech to text, you should definitely be thinking about Deepgram. If you wanna be if you wanna be using low latency text to speech,
+[Speaker 0] definitely at least talk to us. That's a new product for us, but, you know, the next version will be even even more expressive. But right now, it's, I would say, better than, like, Amazon, Microsoft,
+[Speaker 0] etcetera, than their neural models. Not quite as good as eleven Labs.
+[Speaker 0] But but anyway, the next product coming out for us, which I want to give everybody the chance to
+[Speaker 0] try out or apply to for our preview,
+[Speaker 0] is our Voice AI agent, which is a full full stack where we put everything together. So you could if you want, you can use your own API keys and use your own LLMs.
+[Speaker 0] But also, you could have it all put together with Deepgram, and this helps with reducing that latency. So you get your turn taking down to a very short, you know, three hundred milliseconds, five hundred milliseconds, six hundred milliseconds rather than, like, eight hundred or fifteen hundred or something if you tried to piece them together yourself.
+[Speaker 0] And if you wanna get access to this Voice AI agent API, we have a QR code here.
+[Speaker 0] And we have some folks in the back too. If you saw our workshop, I think two days ago with Damien, he gave an awesome workshop. He's in the back. You could talk to him about this. But also, just feel free to screenshot this or go to the link now or whatever it is.
+[Speaker 0] Also,
+[Speaker 0] at at Deepgram, we give out 250
+[Speaker 0] in credit, so anybody can try it out. Thanks, everyone.

@@ -1,0 +1,158 @@
+Title: Scott Stephenson, Deepgram | AWS re:Invent 2025
+
+[Speaker 0] Welcome back around to theCUBE's livestream of AWS re:Invent twenty twenty five. I'm John Furrier, host of theCUBE. This is day two of three days of coverage. It's our thirteenth year covering re:Invent.
+[Speaker 0] We've seen the wave from cloud computing and now obviously the AI and the data kind of abstracting away kind of work. And then the new apps that are coming on, it's really been a great show. Key announcements around the models and then how people are building apps. Scott Stephenson, the co founder and CEO of Deepgram is here. They're doing some pretty cool things. Scott, thanks for coming on day two. We're surviving all day yesterday. How are you how are holding up? Thanks so much for having me. It's been great to have some of the announcements come out with Deepgram and SageMaker with bidirectional streaming. It's also exciting to see all the multimodal announcements and everything.
+[Speaker 0] And I'm holding up alright. It's a lot of walking, but it's been very good. Talk about the news that you guys had with AWS. Because obviously Matt Garman laid out the big stuff and then they had the follow on keynotes.
+[Speaker 0] Really the big push you can see obviously AI factories aligns with kind of the AI infrastructure wave and CapEx. But a lot of the action into kind of end to end
+[Speaker 0] multimodal
+[Speaker 0] models
+[Speaker 0] coming together.
+[Speaker 1] Talk about where you guys fit into some of the news. You guys had some great alignment with AWS. Just give us a quick the news hit. Yeah. Context is key. So there's a lot of basic functionality in models now like speech to text, text to speech, text to text like a like a language model. But in order to get those models to work at the highest level possible, you want to include context. So like in in the context of audio,
+[Speaker 1] are they calling from a car?
+[Speaker 1] Are there children yelling in the background? Or whatever that tells you about the conversation that just the speech to text doesn't tell you. And these are multimodal ways of thinking about things. You're using audio, you're using text at the same time. They also announced images and, you know, you can use this for video as well. And all these pieces give you more context. And one of the big announcements for us is bidirectional streaming in SageMaker.
+[Speaker 1] And this is big because
+[Speaker 1] right now, most
+[Speaker 1] AI that people like the workloads that that people are
+[Speaker 1] have put put out there into the world are actually more like an interactive
+[Speaker 1] or
+[Speaker 1] batch mode workload.
+[Speaker 1] And there's more for LLMs where you load all of the context in at once and then the output streams.
+[Speaker 1] And for voice though, you can't wait to load all the context in at once. You need to have an active conversation like we are now. You're, you know, I'm responding to you. We're doing all this in a hundred milliseconds or less. That means that you need to stream in and you need to stream out. And so this is a big announcement for us that I think will be a primitive that's used for a decade plus. Yeah. Love the primitive angle. Just explain more detail around the importance of the bidirectional because I think that's worth kinda double clicking on because
+[Speaker 0] where does that impact the app? I mean obviously SageMaker has been great for people who going to go under the hood and play around and obviously developers love Bedrock.
+[Speaker 0] But talk about the impact. Where is it going to be impacted
+[Speaker 0] in the advancement? What specifically can you share? Is it just for call centers, connect? I mean, where is it where is it land? And then where does it kind of extend out? What's the headroom look like? Well, I think voice is the first real time workload
+[Speaker 1] where where real
+[Speaker 1] time is super prevalent in that workflow.
+[Speaker 1] But that'll be that'll be big for us. That means call centers. It means business meetings. It means
+[Speaker 1] real time transcription
+[Speaker 1] in hospitals in order to better deliver care, etcetera.
+[Speaker 1] But I think real time AI is just an overall much larger category.
+[Speaker 1] And most AI now is not real time. But we'll probably move to, you know, it's five years, ten years from now, we'll be having the same conversation. And we'll say, man, 80% of tokens are real time now. But the importance of that is
+[Speaker 1] that you reduce the latency. So like in how we're speaking right now, I can respond to you, you can respond to me. Everything is happening in real time. It's streaming into my brain and it's streaming out of my mouth. Yeah. And if you if I had to wait
+[Speaker 0] Yeah. It'd be awkward. And it's slow.
+[Speaker 1] And then finally respond, you know, then it's like this doesn't work. Right? You know? So that's that's the big thing is like, man, do you wanna wait for all of this? You know? And it it it breaks the it breaks the realism of how everything works. And it just
+[Speaker 1] it's the fastest way to turn a customer like in a in a real time interaction is if you give them that weight. It's interesting,
+[Speaker 0] Scott, because what you're bringing up something that's come up all day yesterday and in previous interviews I've done where the latency on real time versus I could wait. I mean, it came up even with some the S3 conversations with vectors and tables which I, hey, okay, I'll wait. I mean, I don't mind waiting if you're to do a on certain things, I need to have specific SLA
+[Speaker 0] on latency.
+[Speaker 0] And how is that going to impact, say, you know, the average developer? I mean, take me through how you guys
+[Speaker 0] engage. Do I just use it in the cloud? Are you going to market with Amazon? How do I Yeah. Yeah. How do I use it? Use Deepgram? Yes. So we're big partners with Amazon. Love working with with AWS. And
+[Speaker 1] and the big thing with you probably hear it over and over is that customer choice, you know, is a big thing for Amazon. And they really take that to to heart. And so,
+[Speaker 1] certain situations, Deepgram's models and underlying platform are are the best for that situation. It's typically real time, low latency.
+[Speaker 1] When you need really high accuracy, then using Deepgram is probably a great choice.
+[Speaker 1] But, you know, there are other products that Amazon has released like the Sonic or like Transcribe, etcetera. And in certain situations, those are gonna be the right choice for the customer as well. But for us, it's usually that super high volume
+[Speaker 1] workload,
+[Speaker 1] the low latency, you need the ability to to make the make the model really good at your challenging acoustic environment
+[Speaker 1] Yeah. Then Deepgram is gonna work really well for that in real time. So you guys optimize really on the front end, on the voice AI piece, and kinda look downstream for Yeah. Nova and other things to kinda pick up. Yeah. We do perception, so speech to text, but we also do text to speech as well. And they're both contextualized.
+[Speaker 1] So
+[Speaker 1] just like if you wrote down a sentence and said you tried to force a text to speech model to say it. Yeah. Actually, if you don't give that text to speech model context,
+[Speaker 1] then it kind of has to say it in a monotone sort of even way. It doesn't know if you just say the word great, you just write the word great, you could say, great or
+[Speaker 1] great or
+[Speaker 1] great or like, all are different things. They all have different contexts. They all have different meanings. Right? But we offer text to speech at Deepgram too. Can speed it up. You can slow it down, etcetera. So it's it's both sides of the conversation. I mean, we're streaming this conversation to the cloud end, pushing to YouTube and all these channels. I mean, we could literally pick up Deepgram and say, hey, optimize the transcription
+[Speaker 0] Absolutely. And then call other functions
+[Speaker 1] and Yeah. Do other things. Like, who else has done conversations like this? Yeah. Yeah. It's it's it's cutting edge, you know. It's if you look at the
+[Speaker 0] closed captions on TV, you know, the news or whatever, they're typically like delayed ten seconds, thirty seconds. That's all gonna be gone. I always hated that. It's all gonna be replaced. Yeah. Always hated that. I wanna ask you about context. You brought that up. One of the things that's come up with some of the s three conversations with some of the engineers was
+[Speaker 0] text and voice well, voice goes to text. Yeah. There's also metadata that kinda Yeah. Makes it bigger because words are words. Mean Yep. But if you have context like vector embeds Yeah. It's come up with kind of a I won't say fatter, more bloated, but like more content. Yeah. How is that impacting some of the tech? Is that something that you guys think about in terms of
+[Speaker 0] Yeah. When you do this text, or is it not an issue? Well, there's a there's a topological affecting. So basically,
+[Speaker 1] do you accept more metadata or not? And there are many models that don't. Yeah. Okay?
+[Speaker 1] But the but the world is definitely moving to this multimodal,
+[Speaker 1] more more highly contextualized type of model. So it might be a perception speech to text model that normally accepts audio. That's how people think about it. But it'll also accept CRM data. So it knows how spell your name, it knows where you live, it knows all this other information. So it can do the perception job even better than it did before.
+[Speaker 1] And I think
+[Speaker 1] that that is a trend that is going to continue.
+[Speaker 1] And
+[Speaker 1] yeah, it's it's all it's all going to be combined together. Like, we have a neural plex architecture
+[Speaker 1] where the entire idea is that context is flowing and being stored everywhere.
+[Speaker 1] And it's definitely going to increase the size of the data that is stored. But most companies are doing this in an intelligent way, where they kind of shrink what that context is, so the most meaning is included in that context.
+[Speaker 1] So you don't wanna you don't wanna bloat
+[Speaker 1] what goes into your LLM by 10 x in order just to give it the context. Right? Yeah. You you wanna pay a little bit of tax on it. 10%, 30%, something like that. So hey, can you compress that down? And that might be through vector embeddings rather than the actual human interpretable text. Right? Yeah. Or or other methods. Yeah. That's awesome. Thanks for explaining that. The other thing that's come up, I wanna interview Matt Garman before Reinvent, he made a quote. He said
+[Speaker 0] something to the effect of chatbots aren't about toys, it's about the system. Talk about the conversational AI, I'll put that in quotes because it's been kind of a category,
+[Speaker 0] chatbots.
+[Speaker 0] People are, know, obviously that's a user experience. Hey, I love talking to the AI system.
+[Speaker 0] Voice is definitely an interface.
+[Speaker 0] What's the difference? How do you look at the system view? Because now with agents, you gotta think about a system kind of workflow. Yeah. Not just, you know, a gimmicky, you know, reasoning chatbot. Building a knowledge bank. Yeah. So knowledge system. Yeah. And the chatbot is just one function in that bigger system.
+[Speaker 1] And you you could have multiple agents working together. One that you never talk to, but it's it's it's that agent's job to go organize your database or whatever it is. Right? And so, yeah, I think it's it's a it's a new world, but you can also just look at it a lot like human systems, you know. Whenever we're trying to accomplish a goal, we have a go to market team, a product team, we have a research team, on the research team, there are managers, there are others, etcetera. And then we also use tools like computers, like others, and then we call those tools, we use those tools. It's all gonna be the same. It'll it'll actually probably manage be managed in a similar way because we have to form it in a way that humans understand, and we understand human organizations. And so then, that's that's how it'll
+[Speaker 0] that's how it'll Well, I love what you guys do. Love the love the the multimodal. I love the speech to text. Think it's gonna a killer app. Obviously, we've been saying that. Everyone's talking about it. But share share your journey. You're the co founder. What's the stats? How big are you guys? Where you at in the progress? What are some of the coolest things you're working on?
+[Speaker 0] Yeah. Talk about talk about the company a little bit. Yeah. We're well,
+[Speaker 1] so we've we've been around for ten years. And we started in the cohort with OpenAI. OpenAI worked on text. We worked on audio.
+[Speaker 1] We were at YC with
+[Speaker 1] OpenAI. Sam was the CEO. He was our group partner. That's great. You know, so but we focused on audio and bringing
+[Speaker 1] bringing end to end deep learning to the audio world and then bringing scale to the b to b world.
+[Speaker 1] And we released our first product in 2018
+[Speaker 1] And since then, it's been high growth mode. But we have a research team,
+[Speaker 1] and we have a product team, and we have a, you know, a full strategic
+[Speaker 1] infrastructure team. How many people on the team? That's about a 150 people. Awesome. We've raised publicly about a 100,000,000, you know, more news to come there.
+[Speaker 1] But, yeah, I started out as a particle physicist. I built deep underground dark matter detectors. I was it was like in a James Bond lair. I'm not kidding. Yeah. It was like yellow railing, you know, the crane,
+[Speaker 1] grinding sparks flying everywhere, etcetera. And I was in a government controlled region of China,
+[Speaker 1] right next to where they launched their satellite facilities. We bought our liquid nitrogen from them, you know, etcetera. It was it was a really interesting time. But what what I thought was, this is so cool. We're two miles underground doing this. Why isn't there a documentary crew here? Yeah. And so we built this little device to record audio all day every day, twenty four seven. Just a Raspberry Pi with microphone and SD card. And then it actually uploaded to s three. So that was my first experience with AWS is, you know, maybe fourteen
+[Speaker 1] years ago Yeah. Or something like that.
+[Speaker 1] Saying,
+[Speaker 1] hey, we need somewhere to store this, but we need it to to be cloud connected. Yeah. So we'll just dump it into s three, and then we'll accrue all this data. Well, we got all this data, and then we thought, okay, we recorded our lives, but we're not gonna take our entire lives. Like, we're not gonna listen to our lives again. Like, that doesn't make any sense.
+[Speaker 1] Yeah. Yeah. One wants a replay. Twenty four seven. You need the highlights. Do it twenty four seven. Exactly. So how do we make a highlight reel? That was the question. Right? How do we make a highlight reel? How do we how do we search to find those? And, you know, long story short there, we searched the world and we couldn't find a good enough solution. We even went to Microsoft, Google. We met with their speech team and we said, hey, we have some weird data, just some scientists underground. We'll give you this data, you know, but can you give us access to your next next gen end to end speech deep learning based speech system? And they're like, that'll never work. We tried it over and over. End to end deep learning is never going to work for conversation. And we're like What? What? Yeah. Yeah. But this is 2014, It's '20 early. And they were it was all these people who were brought up on different types of systems, not end to end deep But you had a you had basically had a corpus. Yeah. Unstructured data corpus. Yep. You had no dogma. Just like, hey, I got audio. And and we had the physicist mindset of, no, I think this is possible. And we got a very similar system working in physics. It was basically like a speech recognition system, but with a 10 word vocabulary.
+[Speaker 0] And it was an end to end deep learning system, and it totally worked. And it did the equivalent data of about a 100,000 streams concurrent for like voice data. So we're like, no, this is totally possible. I don't know what you guys are talking about. So we couldn't get off the call fast enough with them basically, and say, we need to start a company. Yeah. These people have no idea what's going on. Yeah. Exactly. Yeah. So, I mean, that's an interesting time. If you go look at, like, say, 2015 and then 2018 when, you know, OpenAI and then started scratching the surface. Yeah. I mean, it wasn't really on anyone's radar. Was just a bunch of folks just jamming on things. Yep. Mostly research. Yep. And then, you know, some of us were like, okay, my friend just went to open AI. Mhmm. And in Valley Yeah. Where I live, it was like, there's some cool shit going on there. Yeah. And it's like, okay. Then it's like, wow. So that was an interesting time. What was it like? Because, I mean, it has this kinda like a revisionist history. Yeah. It was grinding back then. I mean, it was kinda like then COVID hits. Yeah. Nobody was buying. Yeah. You know? But there were there were a few believers. Like, so if you put a blog post out, and, know, lots of people would read it, they'd say, that's really cool.
+[Speaker 1] If you're a founder, you don't like when people say that's really cool. Yeah. You want people to say, I wanna buy that, you know. Here's my checkbook. That's what you wanna hear. But you hear a lot of that's really cool. But then, you match that up with the future market size. Like now, I would say voice AI is a trillion dollar market, you know? Huge. And we saw that from the beginning. It's like, wait a minute. When you when you get all this stuff working, it's gonna be this huge market.
+[Speaker 1] And so so anyway, we just had that belief. And I think the physicist mindset helps here, because physicist
+[Speaker 1] time scales are like, we might work on something for like twenty years, thirty years, you know. And and it might just be like, it didn't work, you know. And so you're in this like monk mindset, you know, where you're like, I don't care. I'm getting paid, you know, 24 k, 30 k a year. And I'm just gonna keep pushing the ball forward because this is so cool what we get to do. I I I really think I I like to think about what we get to do at Deepgram in that way. We don't have to do it. We get to do it. We're the we get to do this. And so anyway And you're doing it when no one really is paying attention. You're kinda misunderstood. Yeah. And then all of a sudden, boom, everyone wants voice AI. Yeah. And and it's the ten year overnight success. Right? Where where you're like, oh, okay. Everybody needs it. They need to scale it. They need it. It's supported across a 100 different languages. They need it they need it in their VPC. They need it adapted to to their different use case, all of this. And then they're like, where do I get it? And it's like, there's only one place. It's Deepgram. So I think I'll do a documentary on that twenty eighteen, twenty twenty one time frame where cool things happen and controversial things. But I think what's cool is that you guys were coming at it from a science standpoint with research. Yeah. And I wanna ask you about your current research team because this is a pattern I'm seeing where the successful folks aren't like thinking, oh, I nailed product market fit. It's always iterating. Yeah. And they have research teams. It's not your classic applied research or hey, solve the world problems. It's actually directed, it's intentional research. Yep. Share your vision on how you think about the research role in Deepgram and as the things, the high velocity is coming on. So it's like must be I mean, kind of intentional. I guess it's applied, but it's not like the division sponsors some, you know Yeah. Research and how to make the product better. It's more breakthrough thinking or is. It is. Yeah. So you so you do both at the same time where you're you're put you're you have frontier
+[Speaker 1] teams that are working on things that are that we think that in the next two years will be the frontier. And Mhmm. So now we're just trying to pull that forward in time, you know, saying, how do we get that in three months? How do we get that in six months?
+[Speaker 1] And then we're looking toward the future where everything is contextualized, everything is really low latency, real time.
+[Speaker 1] All of the agents are using
+[Speaker 1] other models, other tools, etcetera. But then you sort of you say, okay, that's the vision. But we pull back and say, can we move forward, you know, in time with our research team today? And yeah, we we're the ones who brought end to end deep learning to the speech world. I I I
+[Speaker 1] we were the first people to productize Deepgram. It was the first company to productize end to end deep learning models on GPUs.
+[Speaker 1] At at the time, image models,
+[Speaker 1] any type of text auto correct or anything, was all done on CPUs.
+[Speaker 1] GPUs were thought of as too unreliable. And we're like, no no no, guys. Come on. GPUs are the future. It's math. Let's go. It's Yeah. Matrix multiplication.
+[Speaker 1] We have to figure out how to make it reliable. And so, actually, Nvidia was a was a great investor in Deepgram early on, one of our seed investors, and you know, we worked with them closely. But
+[Speaker 1] with that in mind, like this needs to be a production grade system, and so we are going to be the first to to roll that out into the into the world. Yeah. Because audio has this real time use case, you need to take advantage of the GPUs, and so let's just build it. And I'm willing to wait, you know. If it's gonna take at the time, I would have predicted seven years for the voice revolution to happen. It took about nine, you know. So, hey, you know, for a physicist, like, I'm like, that's a pretty good Yeah. Error bar right there. That's it.
+[Speaker 1] Link of the eye right there. Yeah. Exactly. And so we were already signed up to do it for a long term anyway. And so now I'm just like, look at what's happening. It's so great. You know? It's because AI is going mainstream. It's a great story. First of all, is a killer. Everyone knows that's the interface. You get to see all the all the evidence there. These connected dots. You mentioned Frontier.
+[Speaker 0] And, you know, the term Frontier model,
+[Speaker 0] Now, Amazon's using frontier agents. Yeah. It means something to be a frontier model. Explain in your mind what frontier means.
+[Speaker 0] Because there's there's a lot of people kind of slicing the salami on the definition like, okay. Yeah. It's more of a forward forward at leading edge, but it's reasoning Yeah. Versus say a model. What is the different? What does frontier mean? Yeah.
+[Speaker 1] So
+[Speaker 1] I think a lot of folks will look at that too
+[Speaker 1] on the angle of how many parameters does it have. You know, it's a frontier model because it's the biggest or something. There are multiple frontiers here.
+[Speaker 1] And so you could say I have the biggest model and that is a frontier model. I'm pushing into that regime. That's actually kind of an
+[Speaker 1] easy one to do. Like anybody could set up way too many parameters,
+[Speaker 1] you know, it's a Yeah. Yeah. But really how I think about frontier models is are you bringing a new capability?
+[Speaker 1] So
+[Speaker 1] for instance, with our
+[Speaker 1] we just released a model called the flux model Yeah. Which is it does the job of speech to text, but it also determines is it my turn to talk or is it your turn to talk? Who
+[Speaker 1] are people talking at this time or not? So this is called voice activity detection and end of turn detection. But that's now all fused into that one model that used to do speech to text. Now now it has expanded this. And this is the first model of its kind to do that. It's the first to incorporate context
+[Speaker 1] being injected into a perception model.
+[Speaker 1] And so I think of it like Yeah. When the research team
+[Speaker 1] says,
+[Speaker 1] hey, we need to do this thing, you know, we're hearing all this from the world that the that the world needs this. Do they go look at other papers? Or do they think from first principles? Yeah. Because the other papers, where people have already tried it, and you're like, okay, we're just gonna implement something that they're doing, that's more applied research. When you're doing frontier thinking, no, you're setting up all the experiments yourself. Yeah. And you're saying, okay, it might be this path, it might be that path, it might be that path. You're kinda plowing new ground, basically. Exactly. And doing new things. Yep. Capabilities is really kinda core. Yep. You're pulling out the trees, you're burning the brush, you're flattening the land, you're plowing the field, you're doing all of it. I'm not sure we go another hour just riffing on this. But I wanna ask you one one question because in the eighties when I was playing around with ontologies in my old life CS
+[Speaker 0] degree,
+[Speaker 0] AI was kinda theory. But ontologies were built for like with taxonomies.
+[Speaker 0] Yeah. And word combinations,
+[Speaker 0] linguistics Yes. Was a big focus. What's the words? Apple or fruit or a company kind of thing. Yeah.
+[Speaker 0] Voice is a unique linguistic
+[Speaker 0] Yes. Attribute versus say text. Yeah. You got accents. You got all kinds of context.
+[Speaker 0] What's your vision on this? Because I think this is an area that I've really heard a lot of people talking about the value of voice linguistics.
+[Speaker 0] Because it is language.
+[Speaker 0] Language models. I mean, so like, it's not just written text. Yeah. What's your what's your vision on this? I think this is gonna be an innovation area. Yeah. Even just a single word.
+[Speaker 1] I I wish I had an audio file to play you. Because we we I'll I'll do this when when we're presenting sometimes. But even just a single person saying the same word, hello, they can say it in many different ways. Yeah. Right? But then you put them in different acoustic environments, different accents, different ages, different everything. Every like, there's so much more information packed into a single word in audio compared to written down in text.
+[Speaker 1] And I think what is
+[Speaker 1] sort of unique about this age of AI
+[Speaker 1] is that the you don't like, you don't have to be the smart one
+[Speaker 1] to develop the heuristics for the ontologies,
+[Speaker 1] for the way of organizing it. The what you do is you create the sandbox
+[Speaker 1] and you you feed it the right data, you feed it the right
+[Speaker 1] underlying model architecture, and then you feed it the right curriculum and training to now it the models are like building their own way of thinking that way. So and this is actually the unlock for end to end deep learning. This is the original
+[Speaker 1] insight.
+[Speaker 1] If you rely on people people like like
+[Speaker 1] our research team or any other researcher to come up with all of the insights, Actually, that that's that's the reason that that Google and Microsoft are saying this is impossible. Yeah. You know, like it's They try to get the answer. Yeah. It's like, I'm gonna hard code these things in. You know, it's like, no no no. You have to build the system so that the data teaches the model what to do, basically. And this we're just in the beginning
+[Speaker 1] stages of that still. I I would look at the this like a the there there's an agricultural revolution that lasted maybe fifteen hundred years. There's an industrial revolution that lasts maybe two hundred fifty years. There's an information revolution, which is kind of just ending now, that lasted about seventy five years. That's, you know, storing data, looking at, you know,
+[Speaker 1] transferring it at the speed of light across the world, you know, that type of thing. That's that's the information revolution.
+[Speaker 1] You know, Google's part of that, etcetera. Right? But now we're in the in the intelligence revolution. Yeah. And it's a totally different game. And we see our customers like like
+[Speaker 1] like Salesforce,
+[Speaker 1] like like Decagon,
+[Speaker 1] like Vappy, all all these companies, they have thousands of customers and all of them have different situations. And so you need to build a system that is able to identify that and say, oh, in your situation, the model should see more data like this and then it will be better in over here. But you want a totally automated system to do this. And I think the real time constraint really helps here too. Like in in figuring out the differentiation
+[Speaker 1] because if you say, well, can't just a huge model do that? And it's like, probably it can. Yeah. But it can't do it in a 100 milliseconds. And so you have to build a system that can do all this in a in a very real time fashion. Yeah. And then that separates the real time companies versus like the interactive mode. And that's where the bidirectional streaming comes in. Exactly. Yep. Alright. Well, I really appreciate that laying down that knowledge. That was awesome. Thanks for sharing that. Just, you know, put a plug in for what you're optimizing for. What do you what's your focus? Obviously, you got the primitives out. I'm sure there's more development.
+[Speaker 0] What's the plan?
+[Speaker 1] Yeah. The so
+[Speaker 1] we are continuing to deepen our partnership with AWS. There are so many opportunities in AWS Health
+[Speaker 1] with with SageMaker for the primitives,
+[Speaker 1] but also in the AWS customer service
+[Speaker 1] space and Connect. So we we have an integration with Connect where you can use Deepgram for speech to text, text to speech. And we see a lot of people, a lot of excitement around that, because
+[Speaker 1] just, you know, just like the AWS
+[Speaker 0] and Amazon mindset of giving people a customer choice, in that real time use case, Deepgram fits many use cases. Beautiful. So I'm I'm really excited about that. Yeah. Building block is primitive too. So you got both. Well, Scott, thanks for coming on. You're certainly trailblazing. Love the love the love the story. Love what you guys are doing. Congratulations. Thanks for coming on. Yeah. Great. Alright. Great. It was a great speaking with you and thanks for having me. Alright. Cool. We're going to get this speech to text
+[Speaker 0] more real time. We're almost there. We're doing our best to bring the conversation
+[Speaker 0] here on theCUBE. Thanks for watching.

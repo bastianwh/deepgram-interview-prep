@@ -1,0 +1,254 @@
+Title: WebSummit Qatar 2026: Deepgram CEO Scott Stephenson speaks on AI agents in the Enterprise
+
+[Speaker 0] Good morning. Thank
+[Speaker 0] you guys for joining us in what would be
+[Speaker 0] hopefully a very relevant conversation,
+[Speaker 0] especially with about AI agents and adoption in the enterprise.
+[Speaker 0] I'm Daniel Khan. I lead our
+[Speaker 0] technology investments in software and AI for the Qatar Investment Authority. And I am very pleased to be joined with both Ping and Scott. And it's both very relevant here because we have somebody who covers the AI application side and somebody from the infrastructure side, specifically on the agents.
+[Speaker 0] Let's start off with my first question. That was,
+[Speaker 0] as we think about
+[Speaker 0] AI used to be a research specific problem, I'm just curious as to
+[Speaker 0] how do you guys think about when did it transition over
+[Speaker 0] to becoming
+[Speaker 0] a scaling deployment
+[Speaker 0] on the enterprise side problem?
+[Speaker 1] Yeah. So
+[Speaker 1] thank you for having me and great to be here.
+[Speaker 1] My name is Ping Wu. I'm CEO of Cuesta. And from research to production,
+[Speaker 1] a lot of time I think research focus on the model capabilities.
+[Speaker 1] But in production,
+[Speaker 1] in order to get to the business value, there's the last mile that matters.
+[Speaker 1] And for last miles, for example, in contact center AI agents,
+[Speaker 1] you need to address UX issues, like when the AI agent how do you establish trust with the consumer? A lot of times the callers,
+[Speaker 1] they may not trust the AI agent. They want to get to human. How do you overcome that? There are engineering problems.
+[Speaker 1] How do you detect in real time and the AI agent should shut up or
+[Speaker 1] speak up and to interrupt.
+[Speaker 1] And there are compliance issues. And then there are
+[Speaker 1] when you get to really Fortune 500 enterprise,
+[Speaker 1] there are data residency issues that you have to address.
+[Speaker 1] And lastly,
+[Speaker 1] there's commercial
+[Speaker 1] issues. And not
+[Speaker 1] every use case will have the same business value. And on the one hand, you also have the token price, the unit cost there. So how do you balance that? All these issues are not research issues.
+[Speaker 1] But these are the problems that we have to solve every day to get to the last mile and get to the business value. Yeah.
+[Speaker 2] And
+[Speaker 2] great to be here. I'm Scott from Deepgram. And yeah, my take on this is that
+[Speaker 2] research, most people's focus is just I need the best accuracy.
+[Speaker 2] I'll have the most parameters. I'll spend the most on compute. And I just have to get the best, best, best accuracy.
+[Speaker 1] But for
+[Speaker 2] enterprises and products that are building,
+[Speaker 2] you need really good accuracy. You need the best accuracy. But you need low latency. You need high throughput. You need it to be reliable. You need it to be able to scale up and down throughout the day.
+[Speaker 2] You need it to be efficient so that it can turn into a real business.
+[Speaker 2] And then you need to have that system adapt and get better over time. And yeah,
+[Speaker 2] this isn't really what a research team thinks about. This is what a product team thinks about. And then you just have to have a tight integration with that product team and the research team and the infrastructure that it's being built on in order to provide that product.
+[Speaker 0] And perhaps it might also be helpful
+[Speaker 0] for the audience here to hear what we were discussing backstage,
+[Speaker 0] that there seems to be this disconnect between
+[Speaker 0] true enterprise adoption of AI agents when you listen to any of the earning earnings call or any of the press commentary
+[Speaker 0] versus
+[Speaker 0] on the AI native startups like you guys are, where it sounds like the agent revolution is here. It's happening now. When you listen to
+[Speaker 0] the public software company guys, they're like, no, it's not here. It hallucinates. It doesn't work. It's still a long way from production.
+[Speaker 0] Just curious to hear, where is the disconnect here?
+[Speaker 1] Yeah. I
+[Speaker 1] think it's really about a use case. And for customer engagement, AI, it's a perfect use case for agents.
+[Speaker 1] And it's solving real problems. And it's really tied to business outcomes that you can measure on every call or every interactions.
+[Speaker 1] There are deflection rate and the things that you can automate or
+[Speaker 1] having agents helping humans that take repetitive work out of humans. So there are measurable outcomes that
+[Speaker 1] can be delivered.
+[Speaker 1] And also, I believe that
+[Speaker 1] if you think about at the first principle, what's actually changing is that we have an LLM that's a transformer that's mapping sequences
+[Speaker 1] as input tokens into the output. So that paradigm works very well for the chat use case on the consumer side because that can solve a lot of problems. And then that can also
+[Speaker 1] work very well for coding in enterprise.
+[Speaker 1] And to some degree,
+[Speaker 1] of course, are a lot of last mile work that we didn't do for customer engagement. But it may not work very well into all the other enterprise uses where all these tokens can be not the same paradigm at the consumer side. It's
+[Speaker 1] a lot more
+[Speaker 1] heterogeneous.
+[Speaker 1] You have a lot of contacts in front of different systems that you need to bridge.
+[Speaker 1] And then the
+[Speaker 1] the human output is doing many different actions For the model to output that, it's also a lot more heterogeneous.
+[Speaker 1] So
+[Speaker 1] in my view, it would just take longer as we discussed in the backstage.
+[Speaker 1] Just like steam engine, it take multi decades to really deploy to the end consumers. And I think that will also happen here. Yeah. Think some helpful ways to think about it are
+[Speaker 2] what's
+[Speaker 2] possible?
+[Speaker 2] What can be shown to be possible. This is more toward that research spectrum, right? And it'll get people excited. And you say, wow,
+[Speaker 2] this is something that wasn't possible before. Now it is possible. But there's another question that should be asked. Can I trust it? Can I scale it? And that's
+[Speaker 2] more of a product question
+[Speaker 2] and then a rollout question and establishing a trusting relationship with the infrastructure providers and the
+[Speaker 2] AI software builders.
+[Speaker 2] So when you're thinking like, hey, I want to use Cresta
+[Speaker 2] to help out in my call center.
+[Speaker 2] Can I trust that the product is going to do the job that I want it to do? And that's what they do. That's the last mile, right? And then when you're thinking, yeah, but is it always going to be available? Is it always going to be reliable?
+[Speaker 2] Will you have low latency? Will it constantly get better over time? Then this is like what we do at Deepgram. We we make sure that that that is working. So when you see something new, like today that's just coming out and it's just possible, well, it takes a little bit of time to turn it into something that you can trust. And so just kind of keep that in mind.
+[Speaker 0] Ping, perhaps relevant for you. So as we think about Cresta, I think with your AI agent assist product, at any one point, are close to 20 plus LLMs that are running
+[Speaker 0] for any agent assist. They're operating at the same time.
+[Speaker 0] They have to operate with low latency.
+[Speaker 0] And on top of that, they have to work with a human or work without a human. Yeah. How does how do you think about all of that? And when you were selling it to, say, Verizon or CBS
+[Speaker 0] to to incorporate
+[Speaker 0] your solution there,
+[Speaker 0] what are the biggest obstacles to getting that product deployed today?
+[Speaker 1] Yeah.
+[Speaker 1] First of all, so it's 20 plus models across all the different product suite that we have. So we have different products, after call coaching, real time agent assist, and as well as autonomous AI agents. So collectively, it orchestrates over 20
+[Speaker 1] plus models, but not for every product, it orchestrates 20 plus models.
+[Speaker 1] And
+[Speaker 1] I think just as Scott said, it's really about the last mile and how do you make sure that it's trustworthy
+[Speaker 1] and would build a lot of test cases,
+[Speaker 1] guardrails to make sure that the models is the agent
+[Speaker 1] is performed as expected.
+[Speaker 1] And every time you use an update, there's not going to be regression.
+[Speaker 1] All these cases that
+[Speaker 1] matters in
+[Speaker 1] the real production
+[Speaker 1] use cases.
+[Speaker 1] And
+[Speaker 1] then
+[Speaker 1] last thing I would say is that a lot of these models,
+[Speaker 1] it's not necessarily we optimize for on one dimension.
+[Speaker 1] There are multi dimension. You have to optimize for the right use cases.
+[Speaker 1] For example, the type
+[Speaker 1] type ahead suggestion versus
+[Speaker 1] a real time voice AI agent, the model, the quality and latency and the cost, there is a trade off that we need to find a balance of.
+[Speaker 1] Versus if it's just a model that in research is optimized for one benchmark. For in production, have to optimize for like a multi objective optimization.
+[Speaker 0] And Scott, congratulations
+[Speaker 0] on the round.
+[Speaker 0] Scott just finished fundraising
+[Speaker 0] his new round.
+[Speaker 0] Regarding that, so now you had SAP,
+[Speaker 0] ServiceNow,
+[Speaker 0] Citi
+[Speaker 2] Mhmm.
+[Speaker 0] All coming into the round as well as financial and strategic investors.
+[Speaker 0] What does that tell you about
+[Speaker 0] the importance of voice,
+[Speaker 0] specifically in AI and on the enterprise side?
+[Speaker 2] It's
+[Speaker 2] really interesting. This is something that I have figured out over the last six months of fundraising.
+[Speaker 2] And I think it's fairly unique to this point in time right now. But
+[Speaker 2] I think a lot of the strategic investors
+[Speaker 2] and
+[Speaker 2] companies that are more
+[Speaker 2] AI forward are just sort of having to deal with
+[Speaker 2] rolling out products in short period of time in this intelligence era,
+[Speaker 2] they're actually
+[Speaker 2] ahead of the financial investors in a lot of ways. Because they're trying to build with it today
+[Speaker 2] and yesterday. And they're seeing
+[Speaker 2] what works, what doesn't work, they're not necessarily just buying the narratives. Like they try everything and then they see
+[Speaker 2] how that
+[Speaker 2] compares across all the offerings.
+[Speaker 2] And then they come in with high conviction and say like whenever
+[Speaker 2] you're raising, we want to be in. Or can we lead the round or whatever it is, right? But this is because they know that the product is working really well in comparison.
+[Speaker 2] So yeah, it's been really interesting to
+[Speaker 2] raise this round. We raised the $130,000,000
+[Speaker 2] round
+[Speaker 2] and announced it a couple weeks ago
+[Speaker 2] with
+[Speaker 2] AVP that led it and then
+[Speaker 2] a whole bunch of people like
+[Speaker 2] Tiger and Elkeon and BlackRock and
+[Speaker 2] other folks.
+[Speaker 2] And yeah, I'm really excited about how quickly everybody is
+[Speaker 2] sort of starting to appreciate the voice market now. I think a year ago, maybe it's certainly two years ago,
+[Speaker 2] the voice market wasn't mainstream.
+[Speaker 2] And now it is. I think the world went from pessimistic to optimistic.
+[Speaker 2] It seems like overnight. It took about nine months for that to happen but nevertheless happy to be in this position now. And certainly an incredible roster of investors for
+[Speaker 0] both of you guys. Yeah.
+[Speaker 0] Now, Ping, you yourself
+[Speaker 0] were co founder of Google Contact Center AI. Scott,
+[Speaker 0] or rather Doctor. Scott,
+[Speaker 0] deep matter physicist or an AI expert.
+[Speaker 0] I'm just curious here, when you think about you have the hyperscalers in the room with their offerings,
+[Speaker 0] and then you have
+[Speaker 0] really talented founders and startups like yourself that are AI native,
+[Speaker 0] what do you think are the edge that you have that versus competing with the behemoths in the room? And then
+[Speaker 0] how do you think about
+[Speaker 0] where you excel and what would keep you ahead in this race?
+[Speaker 1] Yes, I think it's really about focus.
+[Speaker 1] And also,
+[Speaker 1] it's about you have the model layer, and you also have the application layer.
+[Speaker 1] For different application use cases,
+[Speaker 1] the thickness
+[Speaker 1] of that application layer to deliver end business value is very different. For contact centers, for customer experience, that layer,
+[Speaker 1] what I learned, is very, very thick.
+[Speaker 1] And then in order to deliver the end customer
+[Speaker 1] business value and across the entire
+[Speaker 1] contact center and customer experience, it's just like a lot of things need to be done that's not model
+[Speaker 1] that's really model agnostic.
+[Speaker 1] So if you have a startup in a startup environment, you can really execute very, very fast. And then also your entire company
+[Speaker 1] is focused on solving their problems. The customer feedback loop is way faster. And it's much easier to incentivize,
+[Speaker 1] to organize incentives so that everyone is aligned
+[Speaker 1] on solving business problem of the customer. So I think that will be our long term edge and just being very, very focused.
+[Speaker 1] Then because itself, the problem space on the application layer is just so massive,
+[Speaker 2] So that will give us the edge that we've been seeing in the market as well as continue going forward. Yeah. Focus matters, like Ping was mentioning. Agility matters. But the way I like to think about it is it's not Deepgram versus Google or
+[Speaker 2] Yeah. Deepgram versus Microsoft or AWS.
+[Speaker 2] It's
+[Speaker 2] Deepgram versus that one product manager
+[Speaker 2] and the roadmap that they had to negotiate with all of their people that they have to try execute on over the next year. And they don't have the agility to do it, the focus to do it. They don't have the same kind of motivation to do it either.
+[Speaker 2] And so
+[Speaker 2] that's actually a much more fair fight. It's actually in
+[Speaker 2] favor of the startups then. As long as you keep your focus and keep chasing after that, then you're going to win. This is especially true when you're in a new revolution. So we are sort of ending the information revolution now. We're entering the intelligence revolution.
+[Speaker 2] And startups are better at it than the hyperscalers.
+[Speaker 2] And the smart hyperscalers are partnering with the startups now. And you're going to see that a lot over the next year.
+[Speaker 0] And have the conversations with enterprises
+[Speaker 0] changed in the last
+[Speaker 0] six to twelve months, say, where what started off as like the board pushing down adopt AI, roll out AI,
+[Speaker 0] to now the conversation turning towards agents. Are there real budgets opening up on the AgenTex side?
+[Speaker 1] Yeah, we're seeing a lot of that. And then that's almost a demand that come to the market all at once.
+[Speaker 1] And from the board level and from
+[Speaker 1] and then they look at their peers. They see the results. And especially
+[Speaker 1] for the area that we're focusing on, it's a really good use case. And it's also very visible because it's customer facing. So we're seeing a lot of demand that suddenly get to the market all at the same time. Got it.
+[Speaker 2] Yeah. When we're planning for Deepgram,
+[Speaker 2] we so
+[Speaker 2] for a long time so
+[Speaker 2] Deepgram's a little over a billion dollar valuation now. When we first got investment in the company it was around a million dollar valuation. And so we've a thousand x the value of Deepgram in like ten years. Know? And I'm like cool. Good. But
+[Speaker 2] we did that on mostly human power and solely human power. Right?
+[Speaker 2] But the next thousand x like Deepgram getting to a trillion dollar company you know is it's not going to be pure humans. Actually when we're when we're planning
+[Speaker 2] out for the company over the next five years or next ten years for the company
+[Speaker 2] the spend on compute
+[Speaker 2] that is for agents. So I'm not talking about doing inference or training. I'm talking about just agent workload
+[Speaker 2] will be 10 to a 100 times more than the human head count which is like totally different
+[Speaker 2] than how you think about companies today where typically it's headcount dominated. So
+[Speaker 2] yeah, we think about it a lot. Over the last two years we've deployed a lot of
+[Speaker 2] agent workflows and intelligence workflows in Deepgram.
+[Speaker 2] We're
+[Speaker 2] the largest audio API
+[Speaker 2] in the world and we're only about But 150
+[Speaker 2] that's because we've already seen success with the agentic workflows. Yeah. I think another thing I probably can add is that
+[Speaker 1] just as Scott said, agents allow you to decouple the output
+[Speaker 1] versus headcounts. So I've seen a lot of customers,
+[Speaker 1] they're really embracing the abundance mindset.
+[Speaker 1] It's like they want to do a lot more interaction with their customers. But currently, they cannot do because they are constrained by the headcounts they have in the call centers.
+[Speaker 1] And now AI agents can give them now the abundant
+[Speaker 1] supply of human like intelligent interactions.
+[Speaker 1] And then they really want to leverage that to bring closer to long term relationship with a customer they traditionally cannot do. Yeah. Yeah. Yeah. Yeah. Think trillion dollar companies today typically have like 50,000, maybe a 100,000, maybe a 150,000 employees.
+[Speaker 2] Yeah. Trillion dollar companies in a few years will have like a thousand employees or 5,000 or 10,000. You know, it'll be an order of magnitude less. And we're already seeing that from the investment side where the average revenue per employee on AI native startups like yourself is significantly higher than what it used to be. Yep. And then there will be a lot of these companies and then that will grow the markets you know drastically. Right now we talk about $3,000,000,000,000 $4,000,000,000,000
+[Speaker 2] companies as really large. In a few years, it'll be like $20,000,000,000,000
+[Speaker 2] $30,000,000,000,000
+[Speaker 2] companies that will be brought on by the intelligence revolution.
+[Speaker 0] Perhaps the best way to wrap this up is if you look forward four years ahead,
+[Speaker 0] Ping, what do you think
+[Speaker 0] the contact center of 2029
+[Speaker 0] looks like? And then, Scott, for you,
+[Speaker 0] what does voice
+[Speaker 0] and the importance of voice look like in the application of AI in the enterprise side? Yeah. Think for contact center 2029,
+[Speaker 1] first, I think there will be a lot more AI agent calling into the contact center. Oh, The other way around. We're already seeing that. Human like conversation
+[Speaker 1] type of AI agent that's calling to contact centers, no longer actually human on the other side of line.
+[Speaker 1] And because contact center really is like a human API to enterprise,
+[Speaker 1] we're going see probably a denial of attack, a service attack onto contact centers with So flood of AI
+[Speaker 1] that will bring
+[Speaker 1] it's necessary for contact center to also become agentic. There will be a lot more AI agents running in the contact center. And the contact center as a whole will become agentic. It will process information in aggregate form and then informing business on what's actually going on with in real time our customer feedbacks. So that's what we're thinking about. Yeah. And for
+[Speaker 2] voice, I think
+[Speaker 2] voice actually was suppressed over the last like twenty to thirty years because the internet happened
+[Speaker 2] and text was really the only thing that could be processed
+[Speaker 2] really easily and cheaply.
+[Speaker 2] But that's no longer true. And as Ping mentioned, voice is the original human API. That's how we originally communicated with each other.
+[Speaker 2] Writing came way later. And then
+[Speaker 2] even technologically,
+[Speaker 2] phone calls happened.
+[Speaker 2] But then the internet sort of suppressed that a little bit because
+[Speaker 2] of emails and that type of thing. But it wasn't because of any first principles reason. It was because the technology wasn't there yet. Well, the technology is here. And so anywhere there's a text box, anywhere there's a button, anywhere there's any type of product, you're going to have an option for a voice interface to it. And you'll just start to treat it more like you're interfacing with a human rather than interfacing with a machine.
+[Speaker 2] And there's 8,000,000,000 people in the world.
+[Speaker 2] Each one of us talks on average about an hour and a half a day. You're talking about
+[Speaker 2] ten, twelve billion hours a day at least that
+[Speaker 2] needs to be processed. We don't we're not even close to even a percent of that at this point. So it's going to be a drastic change. Well, certainly we are living in some very exciting times. I think already 2026 is off to a crazy start.
+[Speaker 0] And I can't wait for what you guys have, ahead of you. Thank you so much for joining us. Thank you. Thank you.

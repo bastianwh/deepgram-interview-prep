@@ -1,0 +1,233 @@
+Title: Scott Stephenson, Deepgram | Cube Conversation
+
+[Speaker 0] Hello, everyone. Welcome to this Cube conversation
+[Speaker 0] with Scott Stephenson, the CEO of Deepgram. And we're gonna be talking, Scott,
+[Speaker 0] about
+[Speaker 0] funding event that recently happened and and more details about where the company is going. My name is Christophe Bertram. I'm I'm a principal analyst here. And, Scott, it's great to have you back on theCUBE. We spoke with you a couple of times last year, and certainly, you had a very successful
+[Speaker 0] event at Reinvent. So I'm sure we'll be talking about partnerships as well. So let's start with the
+[Speaker 0] news or the important funding
+[Speaker 0] news that we should cover today. You you have been building the company for nearly a decade now. So ten years seems like a short time, but it is actually
+[Speaker 0] a lifetime in many technologies
+[Speaker 0] and many industries.
+[Speaker 0] But Deepgram is at the heart of the voice
+[Speaker 0] market, which is absolutely critical
+[Speaker 0] in the AI space right now.
+[Speaker 0] So why was now the right moment to raise what is essentially a 130,000,000,
+[Speaker 0] series c round?
+[Speaker 0] And how does that round change
+[Speaker 0] what you can do and what you could not do before?
+[Speaker 1] Yeah. In the last year, voice AI has gone mainstream.
+[Speaker 1] I think most people have seen that in the applications that they're using,
+[Speaker 1] both consumer, prosumer, or just
+[Speaker 1] food ordering, anything. There's there's new
+[Speaker 1] voice experiences that are
+[Speaker 1] that are becoming possible with the next generation of technology that is rolling out. And I think the world went from a
+[Speaker 1] pessimistic
+[Speaker 1] mindset to a much more optimistic mindset,
+[Speaker 1] And that happened in a very short period of time.
+[Speaker 1] A series of events happened in order to enable that, like
+[Speaker 1] ChatGPT and LLMs
+[Speaker 1] and great sounding TTS,
+[Speaker 1] in other words, voice generation,
+[Speaker 1] and then also real time perception,
+[Speaker 1] like speech recognition and that type of thing all coming together. And that's why it's it's happening all at once.
+[Speaker 1] And the raise is to support the
+[Speaker 1] core efforts that we're doing at Deepgram. So we build frontier models. We put them into real time voice infrastructure that is then hosted across the world so that our partners can build on top of it. And, yeah, the raise is to support that, to support scaling to over a 100 languages supported to scale worldwide,
+[Speaker 1] and we're very happy to be partnering with our investors on that. Yeah. Mean, Deepgram has really established itself as the go to platform
+[Speaker 0] for the voice experience.
+[Speaker 0] So you mentioned the the core priorities here for this this capital. Can you maybe double click and and and tell us how you're going to be allocating
+[Speaker 0] the capital to well, the acquisitions you've you've
+[Speaker 0] completed.
+[Speaker 0] I'm thinking of of one here. You mentioned your core frontier models.
+[Speaker 0] And
+[Speaker 0] and also, I believe, the build out of an actual global
+[Speaker 0] infrastructure backbone for
+[Speaker 0] what is the voice API platform that you propose. So can you double click on that?
+[Speaker 1] Yeah. That's right. The funds will be used to scale the building of the models, of course, but also to expand into
+[Speaker 1] acquisitions that complement our platform. So of one is one of those. This is now addressing,
+[Speaker 1] Deepgram for restaurants, a vertical inside Deepgram now. So if you're trying to get voice ordering into
+[Speaker 1] your application or folks driving up and and ordering, then, you can now have a world class voice experience. And so we're very happy to have the of one team join Deepgram.
+[Speaker 1] And, yeah, with the the global infrastructure build out now starts, real time AI is is different than chat,
+[Speaker 1] like, text AI.
+[Speaker 1] You need infrastructure all across the globe. You need to reduce the latency.
+[Speaker 1] The speed of light matters, in in voice communication,
+[Speaker 1] and so we we focus on that. We are partnering with
+[Speaker 1] AWS and and others in order to build these in order to build the infrastructure that puts these models all around the globe and then supporting
+[Speaker 1] over a 100 languages.
+[Speaker 0] Right. And, you know, what's interesting here is the fact that, you know, voice is becoming central to many applications.
+[Speaker 0] And I think you've been quoted,
+[Speaker 0] as saying that, in twenty in 2025,
+[Speaker 0] you said that I think, voice AI has become
+[Speaker 0] or went from skeptical
+[Speaker 0] to inevitable.
+[Speaker 0] So,
+[Speaker 0] I would like to understand a little more about that.
+[Speaker 0] What has really changed that is convincing
+[Speaker 0] enterprises
+[Speaker 0] that this technology is finally ready? This is not you mentioned real time voice. This is not just, you know,
+[Speaker 0] a computer talking to you. This is a real interaction.
+[Speaker 0] So what are the use cases in the real world that you see as successful? You mentioned food ordering. We've talked about that in the past, but what else do you see, and what has changed really for this adoption to be happening as we as we speak?
+[Speaker 1] Yeah. Customer service,
+[Speaker 1] business meetings,
+[Speaker 1] the medical field,
+[Speaker 1] the these are all areas, like, really large verticals where voice AI is already adopted at scale and growing massively.
+[Speaker 1] Food ordering is another
+[Speaker 1] burgeoning vertical.
+[Speaker 1] But the way I would look at this is anywhere there is a text input, anywhere there's a button, anywhere there's a a graphical user interface,
+[Speaker 1] there's an opportunity for there to be a voice interface.
+[Speaker 1] And so,
+[Speaker 1] yeah, it's it really is kind of there there's a few verticals that are grow that are already big and growing,
+[Speaker 1] strongly,
+[Speaker 1] but there's a you know, there are thousands of applications that are also growing strongly. They they just haven't formed into a larger vertical yet, but it's all it's all happening at once right now. I think 2026,
+[Speaker 1] that growth will just accelerate.
+[Speaker 0] Yes. And and let's double click on on that because, I mentioned that it's really a voice platform, and and you've indicated the funding will help also build, out the the network and the platform itself. You have, I believe, something like 2,000
+[Speaker 0] products that are actually leveraging,
+[Speaker 0] your technology,
+[Speaker 0] and you're talking about,
+[Speaker 0] maybe 1,300, 1,500 organizations.
+[Speaker 0] So tell us about this new initiative,
+[Speaker 0] that you've just launched, which is your partnership program. I believe it's called the, powered by Deepgram,
+[Speaker 0] initiative.
+[Speaker 0] So could you tell us more about that?
+[Speaker 0] You know, what are some of those concrete examples
+[Speaker 0] that can, again, illustrate
+[Speaker 0] how to build the technology in?
+[Speaker 1] Yeah. So AWS is a partner. Cloudflare is a partner.
+[Speaker 1] Companies like Sierra and Decagon are addressing
+[Speaker 1] the large customer service market and solving use cases there. They're Deepgram they're powered by Deepgram.
+[Speaker 1] We have we have many many use cases,
+[Speaker 1] across, several several verticals, and we're really happy to have this, powered by Deepgram,
+[Speaker 1] initiative,
+[Speaker 1] scaling up. Actually, you can
+[Speaker 1] you'll probably see some of this marketing and branding around
+[Speaker 1] because
+[Speaker 1] our our customers and partners here are are happy to have Deepgram inside and
+[Speaker 1] see this as a differentiator for them because
+[Speaker 1] our our platform has a a great trusted brand as strategic infrastructure.
+[Speaker 1] And so when you know that Deepgram is inside, you know that you can trust it. And so we're happy to
+[Speaker 1] to partner with them.
+[Speaker 0] Right. So so let's double click on the
+[Speaker 0] the real time discussion that we had, because if I look at the product side,
+[Speaker 0] you know, products like, you know, Aura,
+[Speaker 0] Nova, Flux,
+[Speaker 0] obviously,
+[Speaker 0] I have also the voice agent API
+[Speaker 0] and Saga. They all squarely aim
+[Speaker 0] at being this real time voice agent. So what is uniquely hard about
+[Speaker 0] real time voice? If you could double click on that for us because I think that's, again, something you suggested that's absolutely critical.
+[Speaker 0] You know? And and so what is so critical that that really changes the the the nature of the conversation
+[Speaker 0] and that maybe a traditional chatbot style AI does not have, for example?
+[Speaker 0] And how are your models specifically addressing this real time
+[Speaker 0] sort of challenge?
+[Speaker 1] Yeah. The challenges are very different in when you're talking about real time. So real time, you're typically talking about a tenth of a second, two tenths of a second, three tenths of a second. You need to have some type of response. You need to have an active listening that's happening,
+[Speaker 1] adjustment and adaptation of the system in a very short period of time. If you have to wait a second, two seconds, ten seconds for a response, it instantly breaks the experience.
+[Speaker 1] And
+[Speaker 1] you basically, you wanna hang up or you wanna turn it off. Right? But if you if it's an engaging, great sounding voice that understands what you're talking about and can just jump straight into helping you, then now you're leaning forward in your seat, you're saying, oh, I would like I would like more of this. Can you alright. Let's let's go solve this problem, and let's,
+[Speaker 1] you know, let's get to the bottom of this. So but, yeah, the constraints on that are are large. It needs to happen in a very short period of time. And so this is where the bigger is better mentality for some frontier model builders
+[Speaker 1] doesn't really fit in with real time. If you just go with the largest model that you possibly can, it's going to be slower than what you need in
+[Speaker 1] to respond with in real time. It won't be able to respond in a hundred or two hundred milliseconds.
+[Speaker 1] So you have to get the right size model with the right size intelligence
+[Speaker 1] knowing about your domain.
+[Speaker 1] And this is a big differentiator for for real time voice.
+[Speaker 0] Right. And you mentioned the
+[Speaker 0] acquisition
+[Speaker 0] of AvOne, which is really a dedicated
+[Speaker 0] Deepgram platform or solution for restaurants offering. So
+[Speaker 0] let's talk about about that. So what
+[Speaker 0] problem
+[Speaker 0] were, you know, were you trying to to solve here in the the drive through
+[Speaker 0] experience?
+[Speaker 0] And what type of problems did the pilots actually
+[Speaker 0] have with earlier experiments?
+[Speaker 0] Because I think we
+[Speaker 0] I I couldn't think
+[Speaker 0] of something more natural than a conversation trying to get breakfast or lunch or talking to someone. You expect to have this all of these intonations, people to take the order correctly,
+[Speaker 0] where if you have to wait one minute for an answer, that's not gonna work. So can you maybe walk us through what the the early pilots
+[Speaker 0] sort of suggested and and really how your models
+[Speaker 0] have really changed,
+[Speaker 0] how the infrastructure is now responding and being built out.
+[Speaker 1] Yeah. I think the agentic architecture is the big difference here.
+[Speaker 1] The way that ordering was attempted to be done in the past, and I mean, even as recent as just a few months ago,
+[Speaker 1] was more of what folks might call slot filling or, like, there it's a much more opinionated way to take the order. And just because there there are so many options, people could ask so many different questions when they're when they're taking orders that you need a much more open ended agentic experience that can on the fly in real time make decisions and
+[Speaker 1] give more information to the to the user, and then finally, you know, land the plane and
+[Speaker 1] and seal the order. And it just wasn't all that possible until the next until the last maybe six months to put all that together in real time. And so the next,
+[Speaker 1] you know, the next level is going to come in these next few months as it's rolled out. We already see it being very successful, for instance, in Jack in the Box and others.
+[Speaker 1] So
+[Speaker 1] the, you know, the future is already here. It's just not homogeneously distributed yet, but that rollout is going to happen very quickly.
+[Speaker 0] And, you know, this, is all made possible because you have essentially,
+[Speaker 0] filed,
+[Speaker 0] many patents,
+[Speaker 0] since your inception in 2016, I believe. So, you've recently added several important, US patents around
+[Speaker 0] transformer based ASR,
+[Speaker 0] so and that's hardware efficiency and I believe also
+[Speaker 0] representation learning. So how do these patents translate into practical advantages for customers in in accuracy,
+[Speaker 0] in latency, or cost? And I expect the funding that you recently received will will help build that technology out even further.
+[Speaker 1] Yeah. That's that's right. The funding helps in
+[Speaker 1] us continuing to push the frontier, so funding our research initiatives, which then turn into products within three to nine months typically.
+[Speaker 1] And, yeah, we've been we've been at the frontier for a long time, filing patents all the way, you know, back to 2016.
+[Speaker 1] And, you know, sometimes it takes a a long time for these patents to get granted, you know, where we we're publishing these patents in 2016, 2018, 2019, and they're just finally granted, you know, in the last, like, year or two. But, nevertheless,
+[Speaker 1] yeah, we've been we've been out there in in
+[Speaker 1] in the frontier
+[Speaker 1] pushing it. And
+[Speaker 1] one thing I think is
+[Speaker 1] a little misunderstood about Deepgram is we don't open source our models, and so not as obvious
+[Speaker 1] what we're doing in order to achieve the the
+[Speaker 1] different performances across accuracy, latency, and cost. But the proof is in the pudding.
+[Speaker 1] You just try it, you know, try it out,
+[Speaker 1] see the accuracy latency and cost benefits of using Deepgram. And then once once users test that out, then they adopt it at scale and rely on Deepgram as their strategic
+[Speaker 1] real time voice infrastructure.
+[Speaker 1] And that's where you see the Powered by Deepgram partnerships coming in where they have selected Deepgram and then they just move forward. And now they have, you know, one less big thing to worry about.
+[Speaker 0] Right. And and you are also opening a Voice AI collaboration hub in San Francisco.
+[Speaker 0] Certainly, I will be personally very interested in visiting it because I'm I'm local. But so so what do you hope will actually happen in in that space day to day? And how
+[Speaker 0] does does it fit in your broader goal of passing and what you've you've, I think, described as an audio tuning test at scale in in in 2026?
+[Speaker 1] Yeah. The audio Turing test is
+[Speaker 1] essentially
+[Speaker 1] a
+[Speaker 1] you know, the standard Turing test is,
+[Speaker 1] can you,
+[Speaker 1] essentially type and text with a computer and tell not be able to tell that it is a computer. So that's the general idea behind the test. And when I'm talking about an audio touring test, where
+[Speaker 1] the the idea here is that you can't tell that you're in real time talking to a machine. And right now, think most people would say if they were talking to a voice AI agent
+[Speaker 1] and they were, you know, trying to discern if it's a human or not,
+[Speaker 1] the vast majority of the time, people would be able to tell, oh, this is you know, I'm talking to a machine.
+[Speaker 1] They could they could try to laugh or, you know, go down different avenues and and things would start to get a little,
+[Speaker 1] you know, it's it would start to show itself that that it's not a, real human on the other side.
+[Speaker 1] One of the big things that's in the way of passing the audio touring test is just passing context throughout the entire conversation. And so this is a speech to speech
+[Speaker 1] way of thinking about the world where speech is coming in, speech is coming out, but the context is shared throughout every piece and component of the system that is generating the response.
+[Speaker 1] And then it's also holding those memories over time so you know, like, if somebody called you before
+[Speaker 1] or what they said earlier in the conversation, you can recall all of this in the in the conversation. And so this is the idea behind the audio touring test. Just like what could a human do in a conversation?
+[Speaker 1] Let's let's make a computer able to do that same thing. And I think we'll be able to, pass that by the '26
+[Speaker 1] with, the launches of our new architectures.
+[Speaker 0] Right. So in the context of, you know, well,
+[Speaker 0] delineated
+[Speaker 0] use cases,
+[Speaker 0] you can also, with context,
+[Speaker 0] include
+[Speaker 0] not only language, but whatever terminology
+[Speaker 0] is used in a specific space,
+[Speaker 0] product names, terms,
+[Speaker 0] the right sort of follow-up questions that need to happen, etcetera. So I'm very curious to see how things evolve. And obviously, it's just the beginning.
+[Speaker 0] Thank you so much for joining us today and for the news about your
+[Speaker 0] new round of funding.
+[Speaker 0] Again,
+[Speaker 0] I think there is plenty that's going to be happening in this space. Clearly,
+[Speaker 0] congratulations again on that 130,000,000
+[Speaker 0] Series C.
+[Speaker 0] And in closing,
+[Speaker 0] Scott, do you have any sort of recommendations?
+[Speaker 0] If I'm a developer, should I go to the hub? Should I try to piece it together myself? Should I come to you? How do I engage to be able to add voice,
+[Speaker 0] natural voice, human voice almost, to to my models?
+[Speaker 1] Yeah. At at our collaboration
+[Speaker 1] hub in San Francisco, you'll be able to come and see demos of new products that are coming out, give us product feedback.
+[Speaker 1] We'll have four deployed engineers there to help you get going.
+[Speaker 1] We'll be doing lunch and learns where you can,
+[Speaker 1] you know, learn from
+[Speaker 1] our, team, our our researchers, our engineers,
+[Speaker 1] and, figure out how to build, what you're looking to build and also learn from other, others who are out there doing it and successful at it. So there's a great community in Downtown San Francisco where,
+[Speaker 1] all voice build a bunch of voice voice builders are building together and every day just coming out with new things. And so it's it it's a really great way to keep up with things. So that's one way. Another way is to go to deepgram.com.
+[Speaker 1] Just try things out. You can get free credit there and just get going.
+[Speaker 1] And then
+[Speaker 1] check out the powered by Deepgram. What what are what are people doing with Deepgram?
+[Speaker 1] So, yeah, I'd I'd be delighted if if folks went out and tried that out. Excellent. Well,
+[Speaker 0] thank you so much, Scott. Congratulations
+[Speaker 0] again on the funding.
+[Speaker 0] And to our viewers, thank you very much for watching us today. My name is Christophe Bertrand, principal analyst at theCUBE Research.

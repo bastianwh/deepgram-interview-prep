@@ -1,0 +1,187 @@
+Title: Deepgram Founder Scott Stephenson Shares Strategies for Scaling and Outmaneuvering Big Tech
+
+[Speaker 0] What's the difference between Tesla or Ford? All their cars have four wheels. They got a steering wheel. They're propulsed through the world. They have turn signals. The difference is not so much like what is the chemical makeup of the metal they use or something like that. It's actually the methodology
+[Speaker 0] by how they arrive at their product.
+[Speaker 1] Welcome to Founded and Funded. I'm Madrona managing director, Kiran Mehandru, here today with Scott Stephenson, cofounder and CEO of Deepgram,
+[Speaker 1] a foundational AI company building a voice AI platform providing APIs for speech to text and text to speech.
+[Speaker 1] From medical transcription to autonomous agents, Deepgram is the go to for developers of voice AI experiences,
+[Speaker 1] and they're already working with over 500 companies, including NASA, Spotify, and Twilio.
+[Speaker 1] Today, Scott and I dive into the realities of building a foundational AI company, meaning they're building models and modalities from scratch. We discussed the challenges of moving from prototype to production, how startups needs to outfox the hyperscalers
+[Speaker 1] while also partnering with them, and, of course, how he went from being a particle physicist working on detecting dark matter to building large language models for speech recognition.
+[Speaker 1] This is a must listen for anyone building in AI. So with that, here's Scott.
+[Speaker 1] To kick us off today, Scott, why don't you share a little bit about your incredible background as a particle physicist
+[Speaker 1] turned voice recognition startup CEO,
+[Speaker 0] Not your traditional journey into AI.
+[Speaker 0] I built deep underground dark matter detectors,
+[Speaker 0] and we're working about two miles underground.
+[Speaker 0] And so imagine a James Bond lair. You know, there's yellow railings.
+[Speaker 0] There's cranes. There's all sorts of, you know, workers, like, milling about in the background with hard hats on and building stuff, and that's exactly what was happening. And we were doing this for a few years,
+[Speaker 0] building the the quietest place in the universe from a radioactivity perspective. And the
+[Speaker 0] purpose of this experiment
+[Speaker 0] was to detect dark matter with a terrestrial based detector,
+[Speaker 0] and you had to build these super sensitive detectors
+[Speaker 0] that analyzed
+[Speaker 0] waveforms, these analog waveforms, hundreds of them in real time. And you try to pick out the signal from the noise.
+[Speaker 0] So we had this experience
+[Speaker 0] building with FPGAs
+[Speaker 0] and
+[Speaker 0] training models with GPUs and doing signal processing and using neural networks in order to understand what's inside waveforms.
+[Speaker 0] And when we were down there, we also noticed that what we were doing was, like, pretty insane, I think. You know? Who gets to do this? Who gets to work two miles underground and work on all this stuff? And so we thought, man, there should be some documentary crew or there should be, like, somebody
+[Speaker 0] down here. There there wasn't, you know, but we're like, well, we could be our own crew. Let's build a little device to record audio all day every day to make a backup copy of what we're doing. And then we started to realize like, wait a minute. You could put these two things together, the types of models that we were building to analyze waveforms
+[Speaker 0] could be used for audio as well. And then the thousands of hours that we recorded then or, you know, many hundreds of hours, you would be able to search through and find the interesting moments inside. And then all the dull moments you would just get rid of. And we we looked at before a
+[Speaker 0] for an API or for a service that would like provide that to us, and this is back in 2015.
+[Speaker 0] And they just didn't exist. And once we looked around long enough, we said, hey. We should just be the ones to build this. And so nine years ago, we started Deepgram. That's an amazing story. Every time I hear it, it is fascinating
+[Speaker 1] just given what you were doing. It is also a reminder for me that some of the best founders and companies
+[Speaker 1] are born out of frustration and extreme pain that they've faced themselves. So that's awesome. So tell me, so at that point, you started Deepgram. Maybe just talk a little bit about some of the
+[Speaker 1] going in theses you had. It feels like you were pretty intentional about building a developer first and a developer centric approach to solving this problem. So maybe just walk us and the listeners through your thinking when you when you initially started Deepgram.
+[Speaker 0] Yeah. This definitely files under build what you know or, like, you are your own customer type way of thinking. We were developers. We were looking for an API so that we could analyze our audio,
+[Speaker 0] and we realized that there wasn't a good way to do that. So let's build that for ourselves, and then we'll be able to, as long as we're scratching our own itch, we'll at least know one customer that would be interested in it. But then we also suspect that there are a lot more out there. And
+[Speaker 0] that was an interesting journey because when we first started, we thought, hey, we'll just speak only solely to the individual developer and that we'll be able to build a product with a lot of users and a and a big company. But that was nine years ago and we quickly realized that,
+[Speaker 0] hang on a second, there's a whole lot of education that has to go on around AI first
+[Speaker 0] for for folks to sort of build up enough demand to support a venture backed company, you know, in that area. But when you look around, there were plenty of other buyers that were
+[Speaker 0] already there and had tons of pain. And this was in the call center space. So recorded phone calls all across the world.
+[Speaker 0] Anytime you hear that this call may be monitored or may be recorded
+[Speaker 0] for analysis later, that type of market was already big. And so we focused on b to b first as a company.
+[Speaker 0] But we were always this developer mindset, and we just believed that in the coming years, you know, just read the winds and the tide and everything that these things are gonna combine. So the developer is gonna get more and more power in the organization and figuring out which product they're going to build. And so if you build with b to b in mind, but then you also build with that individual developer in mind and then you meld them together, then you that's what's gonna create the the really great product along with building the foundational models that supply that. So really, you know, we had some
+[Speaker 0] just initial thoughts around that, and I still believe in them today, and they kinda just turned out to be true.
+[Speaker 0] Another one was around end to end deep learning being the thing that will solve the underlying model problem. So that go to market and product packaging along with the foundational
+[Speaker 1] deep learning model solving the underlying deep tech problem, and you sort of meld all of those together, and then you just, like, put the blinders on and only chase after that, and that's what we focused on. Having worked with you now for a couple of years, I know there's a lot of tech and a lot of foundational tech that you and the team have built, and it was probably not always up into the right from the first day that you started building Deepgram. So maybe
+[Speaker 1] as you go back and sort of think about the early years, you already mentioned one of the challenges you faced, which is how do you convince customers
+[Speaker 1] to buy their foundational tech from a venture backed and and very early stage venture company. Can you talk a little bit about some of the other challenges that you probably faced as you were closing your first twenty, thirty, 50 customers?
+[Speaker 0] That decision to
+[Speaker 0] press pause on the PLG side and going directly to individuals and then focus only on
+[Speaker 0] basically a sales gated,
+[Speaker 0] you know, contact us, you know, form. To go after the market that way was a really big one for us. And we learned that through basically getting punched in the face over and over. And
+[Speaker 0] so that's one, but I already talked about that. But there's another which is the first product that we offered as a company was not speech to text, which is what a lot of people know Deepgram for today. Our real time speech to text and our batch mode speech to text in over like 30 different languages. What we started out, our first first product was a search product a lot like what we were doing in physics where you're trying to find individual events that mattered to you. What you would do is try to find individual words or phrases or ideas that were happening in the audio and then surface those.
+[Speaker 0] But that education
+[Speaker 0] part was we learned very early on that that was too big of a gap for buyers.
+[Speaker 0] How I would think about that today is the product that we built then is essentially a a vector embedding model plus a fuzzy search. So everybody knows these today with, you know, great great companies that do that kind of thing. But we had to make a decision like, well, are we gonna be the, like, fuzzy database vector embeddings company in 2016?
+[Speaker 0] Like, there's gonna be no demand for it for so long. What do people have demand for? Well, they have demand for speech to text. And so and actually early engineers and researchers at Deepgram,
+[Speaker 0] this is one thing that they were
+[Speaker 0] kind of hesitant on, you know, hey, isn't speech to text like
+[Speaker 0] kind of boring? Because they they know about the fancy stuff that is coming. They know about the embeddings. They know about the speech to speech models. They know about all this other stuff. And it's like, yeah. But we have to earn our license to learn in this market, basically. We need to establish ourselves
+[Speaker 0] in one product domain and we're just undeniable in that domain. And then we can expand into these other domains. And it gives us the right to play. And I like to think about that every year, every two years with Deepgram, you know, hey, have we earned the right to play again? Do have we positioned ourselves really well? But I think that early decision to say, hey, the search side by the way, we still have that in our product today. But, you know, like to to switch to speech to text to say, hey,
+[Speaker 0] this straight to developer PLG switch to b to b as the first move. By the way, we we do a PLG and, you know, all of that now and like search and that kind of thing is even better today, etcetera. We get to do all of these things now. But, know, we we had to really put the blinders on early and I think that's an important
+[Speaker 0] lesson for kind of any
+[Speaker 0] kind of company. Pick one thing, be really, really good at that thing, and then see how you can expand it over time. And you might think, hey. I might expand it over quarters or something like that, but it's generally actually years.
+[Speaker 0] But yeah.
+[Speaker 1] Yeah. I love that. And and I think we often get into conversations around
+[Speaker 1] the trade offs between focus and having an expansive vision. But I think it's it's great that you sort of emerged from your position of strength around speech to text and then kind of expanded from there.
+[Speaker 1] Let's go back to
+[Speaker 1] the time when
+[Speaker 1] I remember from our conversations, conventional thinking back then was, like you said, a lot of these hyperscalers were coming in. Google would launch a speech to text product, and there was this fear of commoditization
+[Speaker 1] of the most important source of data inside the enterprise, which is voice. And here's the startup called Deepgram that's venture funded with a few customers that has the best product in the market. And I'm sure you faced a lot of people sort of talking about the commoditization of speech to text.
+[Speaker 1] Help us understand how you kind of went around that, how you went through that. What was your approach to working with the hyperscalers like AWS and Google? And then I wanna get to another moment in the company's history, which I think was really interesting post that. But let's talk a little bit about that first. This is always an interesting
+[Speaker 0] line to walk.
+[Speaker 0] You you do want to create a general model that is good in many circumstances,
+[Speaker 0] and
+[Speaker 0] others out there will be creating that as well. There's other technology out there, and it,
+[Speaker 0] you know, by some measure, this is moving
+[Speaker 0] toward commoditization.
+[Speaker 0] So so in other words, like interchangeable
+[Speaker 0] services like, hey, we build an API service that supports batch mode in real time. Well, there are others out there that support batch mode in real time, and they support English, and they support Spanish, and, you know, all sorts of things. Right? But there are there there are differences between them. There's accuracy differences.
+[Speaker 0] There's latency differences,
+[Speaker 0] the time it takes for the API to respond.
+[Speaker 0] There's throughput differences. There's also differences in where you actually run your computation. So you could do it fully in the cloud hosted by us. You can do it in the cloud hosted by you in your own VPC, or you can do it air gapped in your four walls as well. And so these different areas of competition
+[Speaker 0] and differentiation
+[Speaker 0] start to show up. So there is a little bit of commoditization where you want folks to get together and and learn essentially to build like their first demo to to scale up a little bit, but then they start to feel the pain in the other areas. They start to feel it in latency. They start to feel it in accuracy. They start to feel it in the adapt adaptability of the model or where it runs. And so from our perspective, we were thinking, hey,
+[Speaker 0] we think from first principles
+[Speaker 0] that these systems can be way cheaper than they were before,
+[Speaker 0] you know, a few years ago. The only way to get speech to text was to pay $2 an hour, and I just think that's 10 times too much. But if you drop the price 10 x, then you can get a 100 x or, you know, a thousand x more usage.
+[Speaker 0] And so this is one one angle for us. So you always have to kinda walk the line. You you you have like a kind of a commodity offering, but then you have this differentiation
+[Speaker 0] that makes it plainly not a commodity for a b to b customer that needs,
+[Speaker 0] you know, the best accuracy or the best latency or the best, you know, cogs or whatever it is. Then you actually have these large areas of differentiation.
+[Speaker 1] One of the things that I remember in our conversations early on, the the conventional thinking at that time, if you wanna call it that, was the four things that you mentioned, speed, cost, latency, and accuracy.
+[Speaker 1] In some ways, many of them were mutually exclusive. Like, if you had speed, you didn't have cost. If you had cost, you didn't have accuracy. And and I think one of the things that Deepgram really pioneered was, like, remind folks that, no. It is possible to have very accurate, low word error rate products that are low latency, power, real time applications.
+[Speaker 1] And you can do it at a price where you can still afford yourself 85 percent gross margins. And I know it takes a lot of stuff in the back end, a lot of engineering work that you and the team did. But I think that was that was really interesting. So let's go fast forward now. We got OpenAI,
+[Speaker 1] who is, in some ways,
+[Speaker 1] a hyperscaler. In some ways, it's like a very nimble start up, and it might be the best of both.
+[Speaker 1] And they launch Whisper as their speech to text product. So
+[Speaker 0] let's walk through that sort of moment in time. What did that do to Deepgram? How did how did you react to when that came out? What did you hear in the market? What did you then tell remind yourself and the team to do? I remember when that came out and we did our first testing, we're like, oh, this model's pretty good. And also their mentality on how to structure the model was like, oh, this is this is an end to end deep learning model for real. And up until that point in time, every open source speech to text model was not. It put together several different pieces. So it was missing it was missing mostly on accuracy,
+[Speaker 0] but it also was missing in speed and latency and all that. But if you don't have accuracy, then the other stuff doesn't matter. But we're like, hey, this model is actually pretty good out of the box and it supports several languages as well. But one one thing though to take a step back and look at as us as a company is
+[Speaker 0] who did the first end to end speech to text models in the world. You know, it was Deepgram and we did them like seven years prior to Whisper being released. Right? And so we're kind of like,
+[Speaker 0] hey, like, I'm surprised it took this long for somebody to put all this together and put a model out there. I'm also like glad
+[Speaker 0] that OpenAI, who has a very big marketing bullhorn, you know, they can when they say something, the the world listens.
+[Speaker 0] Now everybody is aware that end to end deep learning works for speech. And not only that, some of these other
+[Speaker 0] things that previously were thought impossible, like supporting multiple languages in a model and that kind of thing were just people didn't think about that. And so I'm glad that they did this education as well into a into a reasonable level on the accuracy side as well. And so it helped everybody get pushed through their learning curve faster
+[Speaker 0] for folks who wanted to implement AI in like voice AI into their products. But I I think from the outside, you might think like, oh, no. OpenAI just open sourced this model. Like, what what's gonna happen? Right? But like we talked about before on the other differentiation,
+[Speaker 0] like latency,
+[Speaker 0] high throughput,
+[Speaker 0] low cogs,
+[Speaker 0] running hybrid in the cloud or on your own infrastructure,
+[Speaker 0] all of those things matter. But also our own models are also more accurate than Whisper too. And there's a reason for that because
+[Speaker 0] Whisper and models like it and many open source models are trained on public data. When our customers work with us, they can adapt models to their own domain.
+[Speaker 0] So in that domain, you can expose your models
+[Speaker 0] to different acoustic environments or audio escapes,
+[Speaker 0] and then the model can get really good at those types of things. If you feed that type of audio to an open source model that's only trained on YouTube videos, it typically doesn't do as well. And so from the outside, it might look like, oh, no. But for us, we're like, oh, yes. Like, great. Everybody's gonna get educated around this. When they try out the open source stuff, try to run it themselves, all of that, they'll be like, wow, this is really complicated. This is expensive. It's hard to make the model do what I want it to do. But now they'll be educated and say, hey, are there other products out there in the world? And yes, there are, you know, Deepgram, where you can build a b to b voice AI product and have it just work, you know. So we definitely had to take a beat as a company and say like, hey, what's our positioning going to be around this? Because the world is going to wonder, you know, like, what do we think about it? But we told you know, I I read a blog post at the time and I probably did, like, a podcast or something about it too, saying, like, we're glad about this because, hey, it's moving all of it forward, and now everybody will be educated about the power of intent deep learning for speech. Now I I remember those conversations at the board level as well where and there was a there was a little bit of a pause. There was a breather.
+[Speaker 1] And then we realized that OpenAI just did Deepgram and this entire speech AI market a huge favor Yep. By educating and having that, like you said, the the megaphone that they had. So that's great. Alright. So if you think about you know, in venture, we always say that the the trick is to be nonconsensus and right. And there's a lot of people that are operating on consensual thinking. And so if you think about what the world believes about AI or more specifically speech AI today that you don't believe to be true or conversely,
+[Speaker 1] what do we not believe to be true that you think it is, it'd be it'd be helpful to hear a little bit of your vision into where this goes and what most of us are probably getting wrong in our assumptions about AI or speech AI.
+[Speaker 0] Yeah. I'm smiling because
+[Speaker 0] six months ago, the answer would be different than a year ago, than two years ago, etcetera. Because it's been such a rapid pace of learning and just everybody paying their tuition around, like, what AI is capable of and how fast it can do different things. I like to think about this like there were tech companies and other intelligence companies, and intelligence companies move like three times faster.
+[Speaker 0] And yeah. So I have to update my own model of like, where's the world at, what does the world understand, you know, compared to our own, and also are there overreactions?
+[Speaker 0] So for instance,
+[Speaker 0] a year ago, it was really plain to see that smaller models, more efficient models are gonna become super important because the cost of the inference is going to matter so much.
+[Speaker 0] And a big reason for that is AI is actually effective.
+[Speaker 0] And so when you scale it up, no company wants to pay a $100,000,000 AI bill. And so over the last year, we've seen that that come true. You know, cogs have become more important, you know, costs has dropped for LLMs and that kind of thing. But we've
+[Speaker 0] we've seen a recent thing now, which is maybe a couple months ago, two months ago, OpenAI
+[Speaker 0] did their demo of GPT four o with with the voice mode.
+[Speaker 0] It's a speech to speech model.
+[Speaker 0] And
+[Speaker 0] the I think the industry probably absorbed that a little too much. And they think, okay, everything has to be a multimodal model. I'll caution folks against that. Multimodal models are great, especially in a consumer use case because,
+[Speaker 0] you know, kind of jack of all trades situation,
+[Speaker 0] you allow them and shape them into a single personality
+[Speaker 0] and then allow them to handle some of the the normal tasks and that will work fairly well. But in the a b to b use case where you're trying to build a voice AI agent that handles insurance claims or you're trying to like, there are so many different things, a different food ordering, etcetera.
+[Speaker 0] They're going to have to interact with CRMs. They're gonna have to these these voice AI agents, just like humans. Just think of it as a human. Okay? They're they're gonna have to interact with a CRM. They're gonna have to interact with a knowledge base. They're gonna have to interact with all with all these things. Just a speech to speech model that is trained to just sound likable
+[Speaker 0] and respond to things is not gonna be able to do that. You're going to have to have separate parts that have different beefed up components and every b to b company is going to have to choose where they want to spend their cogs, basically. So do you need really good speech to text? Do you need really good LLMs?
+[Speaker 0] Do you need really good text to speech? Do you need them to interact with a rag system? Do you need them to interact with whatever next gen, you know, cognitive architecture system that is coming out? And because of that, you're going to need controllability.
+[Speaker 0] So the idea that multimodal
+[Speaker 0] models will, save us all and, like, just reduce all of the complexity,
+[Speaker 0] I don't think that's necessarily true because these models need to interact with all these other pieces. And it's gonna take a while. It's gonna take several years for that to shake out. Don't get me wrong though. Three years from now, five years from now, you'll start to see a condensation
+[Speaker 0] of the different areas, you know, into more multimodal.
+[Speaker 0] It it probably won't be all one single master huge model, you know, but it will be components
+[Speaker 0] of it that you put together. It won't look so much like a Swiss army knife. It'll look more like putting together AWS LEGO blocks or something like that in the future. But at least for b to b right now, you need more control. You don't want to just leave it open ended to a a speech to speech system to handle, like, your your bank account resets and and that kind of thing. You need way more control over it. No. It's alright. I mean, the the pace at which the space is moving just makes anything that you say almost
+[Speaker 1] obsolete by the time you finish saying that. And so I totally resonate to that statement that you have to keep changing your own mental model and your own model by adapting to what's happening.
+[Speaker 1] Alright. Well, let's let's look to the future now. I mean, one of the things I love about this space and speech as a modality or as a as a way of interaction with the world is that it's not zero sum to in many ways. It's sort of like expanding the pie of what's possible once you get to a place where Deepgram gets to and allows people to build these amazing applications. So maybe talk a little bit about
+[Speaker 1] some examples of enterprise b to b applications that Deepgram is powering today. And then as you look forward,
+[Speaker 1] without divulging too much, of course, just what should we expect? What should customers expect? What should the world expect from Deepgram in the near future?
+[Speaker 0] Yeah. We're in a revolution right now. And, I I kind of wince when people call it, like, another industrial revolution. I think it's actually different. So we had an agricultural revolution.
+[Speaker 0] We had a
+[Speaker 0] an industrial revolution. Then we had an information revolution. Now we're in an intelligence revolution.
+[Speaker 0] And I won't go into the specific details of each of those, but, like, intelligence is is different.
+[Speaker 0] And before, just two years ago or prior,
+[Speaker 0] you had to have a human do intelligent work. That is not necessarily true anymore. Just like in the industrial revolution, you had to have a human swing the hammer. And that was that was not true after that anymore. And just like in the information revolution,
+[Speaker 0] you had to write down on paper and file away in a filing cabinet and all of this. Not anymore. Not after the information revolution, you can transmit information
+[Speaker 0] at the speed of light and you can cat categorize it, you can search it, you can do all these things. And so in our current situation, things are gonna change drastically,
+[Speaker 0] but I'm they're not gonna change all at once and a company like Deepgram is not going to try to tackle all these things at once. Okay? So I think it's it's important to recognize that everything is gonna be touched by this just like everything was touched by electricity,
+[Speaker 0] everything was touched by cars and transportation, everything was touched by the Internet, etcetera. So then that comes back to us putting the blinders on and saying, hey, we have a belief that there are these
+[Speaker 0] fundamental infrastructure companies that need to be built that that are also foundational model builders at the same time, and this is what what Deepgram is. And so we have a horizontal platform that anybody could use, you know, ostensibly to do anything. But we're we're going to focus in certain areas that are going to make the world more productive, but also that we have an advantage just from what we have already done or from the way we think about the world. And so that advantage from our perspective is scale. So we always think about the world from first principles and what will scale. And so we're thinking about cost per watt. We're thinking about, like, how much training data do we need in order to do that kind of thing. So we look at the world like, hey, the call centers,
+[Speaker 0] food ordering,
+[Speaker 0] that kind of thing. This is all massive scale and it's all gonna be disruptive
+[Speaker 0] disrupted.
+[Speaker 0] And so we're gonna focus in that area where there's scale. Where there's other areas like doing dialogue for a Hollywood film or something like that, that's not our game. There are other companies that are out there that will that will do that well. I think it's really helpful to think about the world in these in these ways that there's there's certain things that scale gets you and if you drop the price, then now you can kind of change the the face of work and how it happens. So we'll do our part in the voice AI area. There will be other companies doing it from a search perspective. There will be other companies doing it in in text.
+[Speaker 0] At some point in the future, we'll all kind of have to figure out how we all fit together, but that that point is not now. So let's let's just go transform our own respective areas. Scott, one of the one of the interesting things about some of the applications that I hear about from you and and the team that Deepgram is powering,
+[Speaker 1] the distinction between what we hear from a lot of the other other AI companies
+[Speaker 1] is a lot of stuff that is happening in prototype stages, a lot of stuff that is happening in sort of toy boxes.
+[Speaker 1] And I think one of the stuff one of the things that is really unique about Deepgram is it is a foundational AI company that is powering real use cases in production for large enterprises.
+[Speaker 0] But we don't hear a lot of examples of actual AI companies powering use cases in production, and I think Deepgram is an exception in that. It's kind of amazing to me at this point. I I think we could say that by default, you could probably assume that Deepgram is under the hood if the if the speech to text is working well in in whatever product you're using. Don't get me wrong, there are other good technologies out there, but like it's a pretty good bet. And that's just in speech to text. We released our text to speech last year as well, and that is that is growing at a really big clip too. And that's powering that real time agent side.
+[Speaker 0] And so we have we have companies like embedded
+[Speaker 0] device companies
+[Speaker 0] that many people would be familiar with. I actually unfortunately,
+[Speaker 0] I feel like I have to be cagey about this because many of our customers don't like us to say that Deepgram is under the hood. But I can, you know, I can mention some of them. But but nevertheless, there's a lot out there that is being powered right now. If there's one thing to take away from this, it's not like this is coming. It is already here. It's already being utilized and but now it's being utilized in in new ways that
+[Speaker 0] will be even more user facing. And you'll start to think, if I call a call center, if I need to order something, if I'm going to talk to something, you know, online,
+[Speaker 0] you're not gonna dread it. You're not gonna think like, oh, great. I'm gonna spend forty five minutes and it's gonna be a horrible process. You'll actually start to be glad. You'll be like, wow, that was a that was really peppy. It understood exactly what I needed. I solved my problem. You know, I'm in and out in three minutes. You know, that's way better than sending an email and waiting for it to come back three days from now or something. Is there something, Scott, about the nature of the product that Deepgram has or the use cases that you power
+[Speaker 1] that just makes it I I don't wanna call it easier because nothing you do as a start up is ever easy, but easier than many of the other AI companies that are having a hard time moving taking that leap from prototype to actually powering production use cases. Why is it that it's working so well at Deepgram and yet so many AI companies are having a hard time with that?
+[Speaker 0] I think partially,
+[Speaker 0] time is on our side. You know, there's only a handful of foundational AI companies that were started around 2015 and we have the benefit of being one of those. Another is coming from first principles at the problem.
+[Speaker 0] So I'd like to liken this to
+[Speaker 0] what's the difference between Tesla or Ford? Or what's the difference between SpaceX and Lockheed Martin? All their cars have four wheels. They got a steering wheel. They're propulsed through the world. They have turn signals.
+[Speaker 0] You know, the rockets are tall and pointy and they have an engine at the other end. You know, what is the difference? Right? And the difference is not so much like what is the chemical makeup of the metal they use or something like that. It's actually the methodology
+[Speaker 0] by how they arrive at their product.
+[Speaker 0] So you have to think of your company as a as a factory, I think, right now. For to build a true like a true foundational AI company, efficiency
+[Speaker 0] matters, bring in some of the Amazon mindset and everything as well because it's it's really more like three companies in one. You're you're a cutting edge research company like deep mind, you know. And you're a you're a cutting edge infra company, you know, trying to compete with AWS and Google and Azure and all of that. But you're also
+[Speaker 0] you either need to partner with or be yourself an amazing data labeling company as well. And when you get all three of those right, then you can have this this amazing product. So
+[Speaker 0] that's the secret, you know. It isn't that much of a secret, but it's just really hard to do all from of a from a from a lean perspective and from a first principles mindset. But what we're always looking for internally
+[Speaker 0] is instead of thinking, should we hire for that? You know, we think should we do it at all? And then the next thing would be, can we automate this? You know? Okay. The next would be, well, maybe we need to hire for it now, but can we automate it later? So you're always trying to explore and then condense and explore and condense.
+[Speaker 0] And then you rely on, like, this backbone, like, spinal cord of the company or whatever that is, like, just amazingly well suited to accomplish the goal of so for instance, like, the vast majority of models trained at Deepgram now are not trained by a human. They're trained trained by a machine that we built ourselves to do those tasks. Now the frontier models that have never been trained before, they're partially trained by a machine and partially done by a human. They're working at concert. But that type of thing, you know, if you just tried to start building it today, that would be a very good idea to think along those lines. But, you know, the companies that have been doing it for two years, five years, nine years in the case of Deepgram, it's harder to go compete with that. So you have to come up with a new first principles thing that that you think, you know, will will be better in the end. And and it and it might take five years for it to pay off just because of the the underlying moats that companies already have.
+[Speaker 1] Hearing you listening and obviously continuing to talk about where the space goes and how fast this market is evolving and how fast speech AI is evolving, I sometimes wonder if you and I were doing this podcast two years from now, whether it will just be your agent talking to my agent powered by Deepgram Voice AI. So I I look forward to that. You know? And then we'll be like, yep. Yeah. That's what I would say. Actually, it's better than how I would say it. You know? Okay. Good. Yeah. That's great. Well, on that note, I just wanted to say a huge thank you to you on behalf of all of our listeners.
+[Speaker 1] There's so many things I love about Deepgram. There's it's such a joy to work with you. It's a privilege to be your partner on this journey. But but the one thing I've always said that really separates you from many of the founders that we work with is just the audacity of your ambition and where you wanna take Deepgram and and by extension, this whole space that you're operating in. So really appreciate you and really appreciate your time today. Thank you, Quran. Love working with you at Madrona.

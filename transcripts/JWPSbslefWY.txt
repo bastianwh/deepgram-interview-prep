@@ -1,0 +1,318 @@
+Title: Scott Stephenson, CEO at Deepgram | AIMinds #037
+
+[Speaker 0] Welcome back to the AI Minds podcast.
+[Speaker 0] This is a podcast where we explore the companies of tomorrow built AI first.
+[Speaker 0] I'm your host Dimitrios,
+[Speaker 0] and this episode is brought to you by Deepgram.
+[Speaker 0] The number one speech to text and text to speech voice API on the Internet, trusted by the world's top conversational
+[Speaker 0] AI leaders, enterprises,
+[Speaker 0] and startups,
+[Speaker 0] some of which you may have heard of. I'm talking about Spotify, Twilio, NASA, and Citibank.
+[Speaker 0] Today, are joined by a very special guest, the CEO and co founder of
+[Speaker 0] Deepgram itself. What's going on, Scott? How you doing?
+[Speaker 1] Man,
+[Speaker 1] not much.
+[Speaker 0] We're a lot, depending on how you look at it. I'm I'm doing great. Thanks for having me on. Yeah. Well, I'm excited to chat with you all about the inception of Deepgram, all the way into what it is today and the culture of Deepgram because
+[Speaker 0] as we were talking about before we hit record,
+[Speaker 0] we've both got our point of views on the company, and so I think it would be really cool to talk about the different lived experiences that we've had. Maybe you can start us off with your journey and
+[Speaker 0] where you started
+[Speaker 0] in order to get Deepgram
+[Speaker 0] to become a thing. Like, it came from an idea. What was that?
+[Speaker 1] Yeah. We're not we're nine years old as a company now, and the first,
+[Speaker 1] about four years of that was a deep research phase
+[Speaker 1] before we released our
+[Speaker 1] product at scale,
+[Speaker 1] And that's what a lot of people know us for our speech to text in real time and batch mode and, you know, 30 plus different languages.
+[Speaker 1] And we worked on that from 2015
+[Speaker 1] all the way up to 2018,
+[Speaker 1] 2019,
+[Speaker 1] and then released it.
+[Speaker 1] And
+[Speaker 1] that time period, it was just a really small
+[Speaker 1] number of people, like eight people or less.
+[Speaker 1] And
+[Speaker 1] then after that was like the high growth phase of of Deepgram
+[Speaker 1] where, you know, we're hiring a lot of folks, there's a lot of a lot of people using us as
+[Speaker 1] as our speech to text API,
+[Speaker 1] and then now we're the number one speech to text API in the world. And
+[Speaker 1] the we have now expanded to other products as well, like text to speech, and now just
+[Speaker 1] just in the last few days, we've released our agent
+[Speaker 1] API as well.
+[Speaker 1] But what got me started down this
+[Speaker 1] path was,
+[Speaker 1] I was a particle physicist, so I built deep underground dark matter detectors.
+[Speaker 1] And Wow. I was a graduate student
+[Speaker 1] working on an experiment called Panda X,
+[Speaker 1] and it's it was a
+[Speaker 1] joint experiment
+[Speaker 1] between The US and China, and I was at University of Michigan
+[Speaker 1] doing my PhD there in physics,
+[Speaker 1] and we were partnering with
+[Speaker 1] universities in China.
+[Speaker 1] And
+[Speaker 1] the experiment
+[Speaker 1] was located in China as well. There are lot of advantages to that. Things can move fast in China, also material cost is cheap in China, etcetera.
+[Speaker 1] And a lot of the
+[Speaker 1] folks who had actually
+[Speaker 1] build the lab and all the infrastructure around it, you know, it's it it can move a lot faster, and and you can keep the cost low in China. And so because of that, we were able to make the world's most sense detector in the mass range that we were looking at for this dark matter detector,
+[Speaker 1] and we did it in about four years, which is basically three times faster than Yeah. Any of our
+[Speaker 1] And I was so lucky to be part of that. We were a really small team of around maybe 15 to 25 people, it kinda grew over time.
+[Speaker 1] But I didn't realize it at the I wasn't I wasn't really quite aware, cognizant at the time of what was happening, but we had a budget of around like $2,025,000,000,
+[Speaker 1] and it's, you know, 15 to 25 people working over the span of like four years to build like the world's best thing in a deeply technical area. Sounds like a startup, doesn't it? You know? Yeah. And that's basically what it was. It was like this this startup dark matter experiment that started from nothing, where we had to negotiate and figure out where to put the experiment,
+[Speaker 1] get the lab built. We had to do like the HVAC, like the air conditioning and heating and all sorts. We had to we had to figure out everything. We had to get electricity there, we had to
+[Speaker 1] run our own fiber internet. We had to set up our own compute
+[Speaker 1] cluster underground.
+[Speaker 1] And underground is hot. We're two miles underground, and it's, you know, ninety, ninety five degrees, and then you have machines running in there. And so you have to get the heat out, and so anyway, you're you're in this very interesting situation.
+[Speaker 1] We had to problem solve and figure it all out. We had to simulate the experiment, then build the experiment, then run the experiment, then take data, then
+[Speaker 1] then analyze the data, and then see if we have a world class result. We did have a world class result, so that was that was really awesome. Were able to do it in such a short period of time. But one of the reasons that we were able to do it in such a short period of time is that the analysis phase didn't need hundreds or thousands of people to do it like a like many particle physics experiments would need. We used, we only had a few people doing the analysis, and we used a lot of machine learning to help us. We simulated data, and we used a lot of machine learning in order to understand this large amount of data that we were taking with this experiment.
+[Speaker 1] And one very interesting thing about it is, the type of data that we were taking was waveform data. It it looks a lot like an audio signal. It wasn't an audio signal, but it was analog signals that looked a lot like an audio signal. So we had all this experience just working with machine learning and these this type of signal processing,
+[Speaker 1] and trying to find interesting things happening in this data.
+[Speaker 1] And I thought it was just so cool that we were doing this, like, who gets to do this? We're basically in a James Bond lair, two miles underground, building all this stuff. This is this is insane.
+[Speaker 1] And I and I'm just thinking, we should like document this somehow, you know? And so that was myself and and my co founder
+[Speaker 1] Noah
+[Speaker 1] thinking about this, and we built
+[Speaker 1] we built a little device with a microphone, a battery, a WiFi antenna, and just a little chip that is basically made out of a Raspberry Pi for anybody that's familiar with that. And we just recorded audio all day every day, 20 four seven, you know, always going, and then it would upload to the cloud and just store the audio there. And
+[Speaker 1] after we we did this for months, we accrued hundreds or, you know, over a thousand hours of audio,
+[Speaker 1] we had we had a problem, which is, we're not gonna go back and listen to our lives again. That would take your entire life to do it. Sure. So
+[Speaker 1] we that put us in analysis mode then. Well, how could we analyze this like, you know, a few hundred hours or thousand hours of data?
+[Speaker 1] And
+[Speaker 1] we
+[Speaker 1] maybe folks would think your first instinct is like, well, let's build something, but actually, as scientists, you're usually very pragmatic.
+[Speaker 1] You think Yeah. Is there some other tool out there in the world that already does this? And so we went looking for that tool, and we found some of the legacy solutions, we found some of the large hyperscalers that were working on certain things. But when we looked at the capability of them, we were like, this doesn't match up with our experience
+[Speaker 1] in particle physics.
+[Speaker 1] What we were doing in particle physics is way more advanced than this speech technology that we're seeing. So
+[Speaker 1] after after noticing that, we thought,
+[Speaker 1] wow, this is a massive opportunity for a company to start a an end to end deep learning based,
+[Speaker 1] data driven,
+[Speaker 1] audio AI company that can understand what's inside audio and then eventually produce it, and then eventually also just have entire conversations that are automated using this this entire technique. And so we started working on that in 2015
+[Speaker 1] as like we we're a YC company, so we
+[Speaker 1] got investment
+[Speaker 1] for our seed for that, and then we built for those four years like I talked about. And then once we release the product, now we're in this like,
+[Speaker 1] you know, high growth mode where we have a like, we raise a series a, then we raise a series b, and you know, now, you you see the you see the company how it is now, we're around a 100 people,
+[Speaker 1] and
+[Speaker 1] I think a really great group of folks who are just tackling a very difficult problem.
+[Speaker 0] So there was inevitably
+[Speaker 0] a whole lot of complex problems that you had to figure out when you were putting a bunker underground and testing
+[Speaker 0] these physics particles.
+[Speaker 1] How do you go about solving these complex problems? One of the one of the most valuable tools in a physicist's toolkit is just starting from first principles. You just say like, what are what
+[Speaker 1] are the laws of nature here? What are the what are the possible energy scales or dollar scales or human hour scales or
+[Speaker 1] and then look at it from a practical perspective to,
+[Speaker 1] like, what tool like,
+[Speaker 1] processors are available? How much memory storage is available,
+[Speaker 1] what has already been built by other people, etcetera. And you just kinda squint and look at the world and just say, okay, I think there's massive inefficiencies in this area. And so the areas where I think actually the world's kind of efficient given the first principles way of looking at it, or the tools that have already been built or whatever, don't go innovate there. You know, don't don't do that. But then this other area where there where we see like an order of magnitude, or toward two orders of magnitude, or three orders of magnitude of inefficiency Yeah. That's where we're gonna go.
+[Speaker 1] And and then you but usually where there's 10, you know, a 10 x, or a 100 x, or a thousand x efficiency gain,
+[Speaker 1] and it hasn't been done yet, that means that there's some kind of
+[Speaker 1] roadblock in the way, because otherwise people would have already done it, you know? And so that means you're signing up for like this hard battle.
+[Speaker 1] And for us, it was,
+[Speaker 1] you know, inventing the techniques for doing end to end deep learning for speech.
+[Speaker 1] But what that meant was not using any of the tools that were already built.
+[Speaker 1] So anybody who's familiar with speech
+[Speaker 1] from that time period would know that Gaussian mixture models were very popular,
+[Speaker 1] n gram models were popular for language models.
+[Speaker 1] It was
+[Speaker 1] there were
+[Speaker 1] way to finite state transducers
+[Speaker 1] were were popular. There are all these mixtures of different components in a like a pipelined approach,
+[Speaker 1] and you basically just have to say, we're gonna throw it all away. We're just like, it's all we're not gonna use any of it. This was after testing.
+[Speaker 1] This was after like doing research, seeing that those weren't working. We try all the different systems, and we try to extract as much as we can in a short period of time. So think like, work on it for a few weeks, maybe a few months or something. Right? And say, hey, can weighted finite state transducers do what we need?
+[Speaker 1] But it's not just do what we need today, it's do what we need ten years from now, you know, five years from now. Because we wanna bet on an underlying technology that will scale over a long period It's of not just can we solve somebody's problem right now. If it if we were thinking about it from that perspective of can we just solve somebody's problem right now, anybody else can do that, you know. The the hyperscalers or whatever, that's what they're doing. We're thinking, no, we're starting a totally different company here, which is, you know, a a deep scientific technical bet that
+[Speaker 1] data driven
+[Speaker 1] end to end deep learning is going to revolutionize how all this works, you know. It's it's going to give you 10 x, a 100 x, a thousand x,
+[Speaker 1] like different scaling.
+[Speaker 1] And and if and if what we're working on doesn't have the potential to do that, why are we working on it? That doesn't make sense. I think there is in any type of technology, there's like a scientific phase,
+[Speaker 1] and then there's an engineering phase.
+[Speaker 1] And in the scientific phase, you're talking about orders of magnitude.
+[Speaker 1] And in the engineering phase, you're talking about percents.
+[Speaker 1] And
+[Speaker 1] we're looking at the problem and saying, if this is just an engineering problem,
+[Speaker 1] there's no reason for us as scientists to be doing it. That doesn't make any sense. Right? But if this is a scientific problem, and we're discovering the fundamental laws of intelligence, and we're applying them, you know, using first principles,
+[Speaker 1] you know, and thinking about the energy spend to do it, and just the all these all these principles basically,
+[Speaker 1] then
+[Speaker 1] then, you know, now that's something that for that's a job for us to do. If it's just, you know, getting the next 30%, squeezing the next 30% out of a certain architecture or something like that, that I don't know. Like, that's that's that's not my expertise.
+[Speaker 1] We have plenty of people now at Deepgram that that do that kind of thing, because our our products, like our for instance, like our speech to text is, you know, now nine years mature from where we started back then.
+[Speaker 1] But but even then, we're still reinventing the architectures now, getting another
+[Speaker 1] order of magnitude or two x or something like that, and that's the science phase, and then there's an engineering phase after that that that, you know, extracts the next bit of it. But but yeah, so we wouldn't we wouldn't pursue this problem if there wasn't a 10 x involved, basically. So
+[Speaker 0] So one thing people
+[Speaker 0] recurrently tell me they love about Deepgram is how fast it is. I think that is something that is undoubtable.
+[Speaker 0] Was that in your mind from the beginning, or when did you realize that was something that needed to be paramount to what you're doing? Yeah. It was the most strike so
+[Speaker 1] going back to, you know, the early days in Deepgram and even and even now, it's one of the most striking things that you see when you try to use
+[Speaker 1] any any tool,
+[Speaker 1] even like a professional, you know, API that was available then, or like an open source tool, or you try to build it yourself using old techniques that use a beam search and that kind of thing, and you're like, oh my god, this is so slow.
+[Speaker 1] You know, it's taking an hour to process an hour, or it's taking twenty minutes to process an hour. How is this like a thing, you know? There there are many other more complicated things that we do in the world that do not take that amount of time to process. Also just,
+[Speaker 1] if you're thinking about what the world is going to need five years from now, ten years from now, twenty years from now, everybody
+[Speaker 1] is spending tons of compute to understand just like an a one hour meeting or something like that. It just doesn't make sense. Like it's it doesn't doesn't make sense from a dollar perspective, it doesn't make sense from a time perspective. So you have to just kind of trust that
+[Speaker 1] I like one way I like to think about it is thirty years from now,
+[Speaker 1] do you believe that it's gonna take twenty minutes to process an hour of audio? I do not believe that. No. No way. Now, thirty years from now, do you believe that it's going to be just as like bad as it is now? I I do not believe. Like from a from an accuracy perspective, I do not believe that. Thirty years from now, do you think that these services are only gonna support 30 languages or accents? No. I think it'll support thousands. Right? So you you you start to I think the thirty years timeline really helps you with breaking out of these, like, percent type, you know, improvements.
+[Speaker 1] And you say,
+[Speaker 1] and then a good another good way to think about it as a company is, well, thirty years from now, all of those things are going to to be there. Are we gonna be the company to create it? You know, and and
+[Speaker 1] because somebody's gonna do it, you know. Somebody's gonna do it, but are we the ones to create it? Okay. And if we are the ones to create it, we're the accelerators of creating it. Sure, thirty years from now that may be the case just naturally. If if if we don't exist as a company, it might be thirty years from now that all that exists naturally. But what if we can make it exist in ten years? You know, how much can the benefit how much can the world benefit
+[Speaker 1] in the twenty year gap that that, you know, happened there?
+[Speaker 1] And
+[Speaker 1] these are these are the types of like the dynamic range thoughts that I,
+[Speaker 1] you know, love to think about in the leadership in Deepgram, but also just across the company
+[Speaker 1] for for folks to
+[Speaker 1] like, you have your day to day of your of your trying to achieve a certain, you know, goal, get a certain model out, get a certain product out, help certain customers get going, etcetera. You
+[Speaker 1] have to exist as a company, and not only that, you learn from your customers in this process, etcetera. But the whole time, you should have a background process running saying, okay,
+[Speaker 1] in the next six months, we're gonna throw all of this away, and we're going to, you know, invent a totally new architecture for how this will work, and it will work the way we want it to work, not just are able to make it work right now.
+[Speaker 1] And so you have to constantly be reinventing and disrupting yourself and innovating in the company.
+[Speaker 0] Yeah. It's almost like the
+[Speaker 0] idea that came to my mind was
+[Speaker 0] thinking about what it would be like or what are almost like guarantees in your mind in thirty years, but then can you compress that down and do the whole accordion type thing and say, yeah, instead of thirty years, can we do it in five or can we do it in six months? Can we get something that is just so unreal,
+[Speaker 0] you would think it came from the future?
+[Speaker 1] Yeah. Yeah. And and
+[Speaker 1] and take,
+[Speaker 1] you know, take the that thought process like really seriously and say, you know, for instance, if you say, hey, we want to compress that down.
+[Speaker 1] Assume you have the same number of human hours to produce it. Right? So you say, okay, over time you organically like build a company and it goes from, you know, 10 people to 50 people to a 100 people to 200 to 500 to a thousand to whatever. Okay. Well, you need to compress the hiring of all of those people. That might be your first thought. Right? Then you say, well, do we really need to compress the hiring of people? We're an intelligence company. We're we're in a new phase. We're in the we're in the intelligence revolution.
+[Speaker 1] Actually, machines can provide intelligence,
+[Speaker 1] and humans can provide intelligence.
+[Speaker 1] So we don't have to just use artisanal intelligence to build the company, we can use the machine intelligence to build the company as well. So could that be the thing that accelerates the timeline? And now, if you have to if you're thinking that way, you back up in the system and say, okay, well, if we had the humans creating all the models and writing the documentation and doing all this, because this is what happens in companies,
+[Speaker 1] Then what pieces of this are our biggest road blockers? What portions of it can we automate? What portions of it can we insert machine intelligence in?
+[Speaker 1] What what portions can we
+[Speaker 1] add essentially like a machine learning exoskeleton
+[Speaker 1] to the people who are in those positions, you know, in the company, and is that the thing that's gonna accelerate us? And is it gonna accelerate us 10%, 50%, two x, 10 x, a 100 x, or like, what's it gonna be? Right? And so if you
+[Speaker 1] but
+[Speaker 1] one of the most exciting things in the last,
+[Speaker 1] you know, decade that has been developed, and especially the last two years, think everybody in the world is starting to realize that you can have agents, you can have machine learning, you can I I think a I think a great way to think about this is, it used to be that like 90 per or you know, 90%, maybe
+[Speaker 1] 60 to 90% of people in a company were not managers?
+[Speaker 1] Now everybody in a company is a manager. They're a manager of AI systems and like that that's just what the definition of an of an intelligence company is going to be. So
+[Speaker 1] constantly thinking about these things and trying to reinvent like your blockers and say, okay, these are a blocker if we only use human intelligence to do it. Well, what if we don't use only
+[Speaker 1] only use human intelligence to tackle that problem? Okay? Then we can come at it from a different angle. And again, I think it really helps to think in that thirty year time horizon. Well, if we don't, somebody else will, you know. So
+[Speaker 1] so so any kind of like,
+[Speaker 1] you know, momentum that you have as a company that says, well, we have a great hiring pipe this is just one example, you know, like we have a great hiring pipeline set up, and we could just keep going that way, and we know that we would keep, you know, winning on that side for the next three years or whatever. Yeah, but three
+[Speaker 1] years in the in AI timeline
+[Speaker 1] is like ten years in normal tech company timeline. Yeah. You know? And if if you're not building the
+[Speaker 1] machine intelligence acceleration into your company over those three years, and you're just doing it the old way, then you will you will just like be blindsided later on by a company that is doing it that way. So this is just one example, but there there are many in the company
+[Speaker 1] in go to market, in product building, in customer success, in all sorts of areas.
+[Speaker 0] So, exactly. There's so many different vectors that you could pull on and try and think how can I do like that full time or where you have the line that's going across the page and you say, yeah, it can actually touch the back if you just fold the page type thing?
+[Speaker 0] I
+[Speaker 0] wanna go into because you're talking about machine intelligence and you're talking about how to
+[Speaker 0] basically level up the company.
+[Speaker 0] One thing that I find fascinating about that is
+[Speaker 0] machine intelligence is one thing, but at Deepgram,
+[Speaker 0] it's probably one of the most humane
+[Speaker 0] places that I've worked at. Like, the human is very much considered
+[Speaker 0] in
+[Speaker 0] the
+[Speaker 0] working environment.
+[Speaker 0] And so when did the cultural aspect start to become something that was so important to you?
+[Speaker 1] We're a learning company.
+[Speaker 1] And if we're if we cease
+[Speaker 1] to be a learning company,
+[Speaker 1] then kind of the spirit has died at Deepgram.
+[Speaker 1] And I'll I'll explain to you what I mean by that. Our humans learn, and we're constantly learning.
+[Speaker 1] In order to have humans learn and constantly be learning, you have to afford the opportunity for that. You have to afford the opportunity for mistakes a lot of times, and you know, mistakes teach us a lot.
+[Speaker 1] You you have to set aside budget to go after problems that are maybe too too big and hairy, and you have to dial them back and whatnot, and and then there are certain things where you have to be disciplined and think like more from like a hygiene perspective or something like, hey, it's great to have artists and, you know, scientists and things like this, but also we have projects and we have customers and things need to end up on time. And so basically, you're you're kind of book ended, you know, and that you're you're doing this you're doing this dance of
+[Speaker 1] working with your customers,
+[Speaker 1] having them help guide the product, and then they can, you know, through
+[Speaker 1] providing value to them, they fund the the development and the rest of the company, and then we reinvest that back in, and then yeah. So but I think
+[Speaker 1] you just gotta kinda look at the I know I was just talking about machine intelligence and human intelligence, and, you know, there's going to be a massive switch to a lot of intelligence being done by machines.
+[Speaker 1] But still, I believe that
+[Speaker 1] companies are at least for the next thirty years, you know, beyond that, I'm not sure, you know, but at least for the next thirty years, companies like, just look at the name of the companies, like, or like like literally the word companies, like a group of people, you know, trying to accomplish a task. That is still going to be the thing. And again, go you know, it's index back to what I was saying before about everybody's a manager now, You know, that that's still going to be the case, that the novel unique things in the world,
+[Speaker 1] humans are going to gravitate toward controlling,
+[Speaker 1] or you know, that's where they're gonna put their intellect into it. And so, just like, you know, two hundred years ago, a lot of folks might swing us a sledgehammer
+[Speaker 1] to
+[Speaker 1] to like lay down railroad tracks or something like that, but now we built machinery to like do that, and then that increases the productivity of the world.
+[Speaker 1] Yes, it's true that there are people that that were laying the railroad tracks then that, you know, immediately if you just designed a machine that did that for them, they would you know, you would have like a you have an unemployment problem for for that particular sector. Right? But these things happen gradually, and then people retool, and also generations happen, and their kids learn about new things, etcetera. And then we all benefit from like the productivity gain
+[Speaker 1] over time on average, you know. And so I'm
+[Speaker 1] I'm constantly thinking about that in Deepgram, you know, how do we so
+[Speaker 1] how do how do we, like, how do I myself in my daily job, how do I put myself out of work with intelligence, but then learn a new thing?
+[Speaker 1] How do I delegate to others? Because I'm I'm constantly trying to find
+[Speaker 1] world class
+[Speaker 1] executors in Deepgram,
+[Speaker 1] so so that I'm
+[Speaker 1] so that people in the company don't think, you know, Scott would be the best person for that job. No. And like, I I want I want me to be to to to at least for every for every individual piece of Deepgram, there should be at least a person that everybody's like, woah woah woah, you don't want Scott doing that. You want the, you know, the expert doing that. Right? You want the expert doing these things, you want that. Right? And then and
+[Speaker 1] I I I think, you know, you want everybody in the company kind of thinking that way, because then it propels you forward in this in this much faster
+[Speaker 1] arc.
+[Speaker 1] But I think also when you have when you employ highly intelligent people, they're very satisfied in that environment then. Because it isn't like, hey, it's three years later and I'm still doing the same job. What could I you know, am I gonna learn? What am I gonna do with my life? Because you're you're talking about really, you know, highly intelligent people, tons of horsepower.
+[Speaker 1] How do you keep them satisfied? Well, you keep them learning, you know? Going back to what I was saying, you know, we're a learning company. Our machines learn, our humans learn, we're learning from our customers, our customers are learning from us, we're educating them, etcetera. And so we can't we can't ever lose that thread.
+[Speaker 1] But yeah, hopefully that gives you an idea of like where I come from, but but then how does the
+[Speaker 1] how do you actually build a culture for that? I think
+[Speaker 1] we are lucky in that myself,
+[Speaker 1] Adam,
+[Speaker 1] Sypniewski, our CTO,
+[Speaker 1] Noah, my other co founder, several other people in Deepgram, especially in the, you know, the first like cohort of 10 or 20 people that worked at Deepgram. We all came from a very academic background,
+[Speaker 1] PhDs and, you know, post docs and that kind of thing. And that type of environment,
+[Speaker 1] it is a very similar type of environment where learning is, time for learning is afforded,
+[Speaker 1] know, crazy ventures are accepted, etcetera, but then you also need to deliver on timelines.
+[Speaker 1] And
+[Speaker 1] one thing that I think that is a little bit different about startups though, is that
+[Speaker 1] in academia,
+[Speaker 1] you have to spend like 75%
+[Speaker 1] of your time begging for money, and in startups, you know, it's like 10% or less.
+[Speaker 1] Shit. You act the fraction of time that you get to spend on like pushing the frontier is way higher in startups compared to academia.
+[Speaker 1] I wish that would change for academia. There's like some structural things that have to happen there. I would I would love for folks to not be saddled with that. But at least in startups, you don't have to do that. And so things can move very quickly, and especially in intelligence, you you you can see that now, like, it's hard to compete with startups
+[Speaker 1] in machine intelligence if you're in academia. You basically have to focus on small data sets or, you know, novel small architectures or something like that, which are very valuable. But yeah, hopefully that gives you an idea.
+[Speaker 1] I would love to hear actually your your your thoughts on it though, you know, because you're in it too, you know. I can say what I think about it, but yeah.
+[Speaker 0] Well, from my perspective,
+[Speaker 0] you set the tone
+[Speaker 0] on the day that I joined and
+[Speaker 0] I was given a video that said, here's the CEO,
+[Speaker 0] here's what the company's about, watch this video. And it was you eating like a
+[Speaker 0] ghost
+[Speaker 0] pepper
+[Speaker 0] and then trying to explain what the company is about and what we do and what the mission is. And it was almost like you you saw an episode of Hot Ones and you were like, I'm gonna do that to myself.
+[Speaker 0] I think that's what our onboarding video should be.
+[Speaker 1] Am I wrong there? Did you Pretty much. Yeah. It was that and and the same thing for customers, know, try to get attention
+[Speaker 1] of the customer, you know, go to extremes basically, right? What are some extremes that are acceptable, right?
+[Speaker 1] And and that are relatable,
+[Speaker 1] know?
+[Speaker 1] But
+[Speaker 1] but yeah, and and then put also showing that like, I'm not I'm willing to put myself in a stressful situation for Deepgram, you know? As
+[Speaker 1] hopefully I should be, you know? But also, you know, that is allowed at Deepgram to do some to do some pretty, you know, out there things.
+[Speaker 1] Like, we we send that video to prospects, you know. We still send that video to prospects. And,
+[Speaker 1] yeah. And
+[Speaker 1] but it is one of those things that's memorable, you know, saying
+[Speaker 1] you know, for folks thinking like,
+[Speaker 1] there's something off about that company, but I like it. You Like
+[Speaker 1] it's not the same just like, like Exactly.
+[Speaker 1] You know, cookie cutter, like, down the fairway, you know, way to do things, like, no, we have that kind of artist, scientist,
+[Speaker 1] academic, like, bend to what we do. Yeah. It immediately gave me permission
+[Speaker 0] to be myself. That's the feeling that I took from it. Was like, wow, if that's what our CEO is doing, then I can do what I do and,
+[Speaker 0] like, I don't have to try and fit into some mold that I think is needed or
+[Speaker 0] the idea of
+[Speaker 0] the corporate
+[Speaker 0] whatever
+[Speaker 0] just went out the window. And so Yeah. I I really appreciated that as soon and like I said, it was setting the tone from day one. The other piece that I'm absolutely in love with is, it's remote first
+[Speaker 0] and it has a such a strong writing culture.
+[Speaker 0] And so,
+[Speaker 0] you can always find docs. People are always asking for docs, referencing programs or referencing things.
+[Speaker 0] And that
+[Speaker 0] is such
+[Speaker 0] a blessing
+[Speaker 0] when you're a remote for first culture.
+[Speaker 0] Like, the
+[Speaker 0] ability to
+[Speaker 0] not have to get on a call with someone when they need your help with things
+[Speaker 0] as the default,
+[Speaker 0] but as, like, once you've
+[Speaker 0] exhausted all the other possibilities,
+[Speaker 0] for me, is huge.
+[Speaker 1] And then the fact that that enables
+[Speaker 1] information
+[Speaker 1] retrieval,
+[Speaker 1] especially through, like, new intelligence systems, you know, before it might have been a standard search, right? But now you can use rag type systems or, you know, embeddings and whatnot. So, yes, we have large company, lots of documentation, many things going on. We record all of our internal meetings and everything as well, and so like information is all over the place, but you can a lot of times, can still find what you're looking for because of the intelligence
+[Speaker 1] tools that we either adopt from others that that that are building them, like like our customers or other companies that are out there in the world,
+[Speaker 1] or that we built ourselves internally in order to allow that.
+[Speaker 1] The one one thing that I really really hate, like, there's a there you know, that I I just can't shake, and it like, it's it's something that I chase all the time, which is when you have a great idea, but you don't have a place to put it, or you don't have a place to see if other people have Oh, that same idea, or if you, you know, this is partially one of the reasons that we have so many Slack channels in Deepgram as well. That like,
+[Speaker 1] this this is this is a great idea. We maybe should not do it right now. Okay? And and I want everybody in Deepgram to be able to have this way of thinking, right? And then you you put it in the icebox, you put it in the parking lot, you know, whatever
+[Speaker 1] whatever analogy you wanna think about, but but don't lose it because those are like the little brilliant pieces
+[Speaker 1] that maybe it's like this moment is not the exact time to do it, but maybe a week from now, maybe a month from now, maybe two years from now, etcetera, is the time to enact that, and then you kind of
+[Speaker 1] this is a stupid analogy, but you know the the cicadas like rise out of the earth like seventeen years later all at the same time or If
+[Speaker 1] you actually have those little pieces of information stored around, you have them documented, you have people aware that it was talked about, you have all all of this going on, that when the moment is there, then you can have it all come up at once. And like, example, this is what happened with our TTS last
+[Speaker 1] year,
+[Speaker 1] Sure. You know, we had lots of different threads going on, but we tried not to lose any of the information over time. And then as soon as we're like, okay, the the market is ripe now for TTS,
+[Speaker 1] let's go,
+[Speaker 1] then then that was that was what allowed us to release something very quickly with with good quality.
+[Speaker 0] Well, Scott, this has been amazing. Thank you so much for coming on here. This is
+[Speaker 0] really cool to have you doing this and sharing your
+[Speaker 0] origin story all the way to how you build in the company. And it gave me a whole new perspective on many different things.
+[Speaker 1] Well, yeah, thanks so much for having me. You know, we we are this remote first
+[Speaker 1] culture, but also we have
+[Speaker 1] an office in the Bay Area, we have an office in Ann Arbor, Michigan, near University of Michigan, and then we have an office in Texas too, in Austin.
+[Speaker 1] And so, you know, we're always
+[Speaker 1] happy to meet great people
+[Speaker 1] in those physical locations or online as well. We have a community
+[Speaker 1] that people can join like a Discord server and
+[Speaker 1] meet us, talk about,
+[Speaker 1] you know, using the service or just meet us in general.
+[Speaker 1] You know, I'm I'm I'm pumped about the community that we're building there and thanks for having me on.

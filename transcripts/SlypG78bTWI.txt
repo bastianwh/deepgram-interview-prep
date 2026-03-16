@@ -1,0 +1,236 @@
+Title: Deepgram CEO Scott Stephenson: The Audio Turing Test & the Future of Voice AI | Vapicon 2025 Keynote
+
+[Speaker 0] Our next presenter is the cofounder and CEO of Deepgram.
+[Speaker 0] Please join us in welcoming Scott Stephenson to the stage.
+[Speaker 1] Hello,
+[Speaker 1] everyone.
+[Speaker 1] Also, thank you to Jordan for an awesome keynote and getting everybody kicked off and warmed up. And actually, like, I don't have to get everybody hyped about like just the voice market anymore.
+[Speaker 1] So thanks thanks, Jordan.
+[Speaker 1] But I'm Scott. I'm from I'm from Deepgram.
+[Speaker 1] Folks might know us for the models and infrastructure that we build that power voice AI voice AI. A lot of products that are built today
+[Speaker 1] utilize Deepgram under the hood in order to provide speech to text, text to speech,
+[Speaker 1] and voice agent functions.
+[Speaker 1] And our
+[Speaker 1] marketing team had a little bit of fun with our slides here, so
+[Speaker 1] I'm here to talk
+[Speaker 1] about going to the audio turing test and beyond.
+[Speaker 1] And
+[Speaker 1] hopefully,
+[Speaker 1] you know, hey, we wanna fly here, but hopefully it's at least falling with style if anybody gets that Toy Story reference from back in the day. But I wanted to talk about where we started.
+[Speaker 1] So I'm a particle physicist. I built deep underground dark matter detectors,
+[Speaker 1] and I was like two miles underground.
+[Speaker 1] And it's insane. It's like a James Bond lair, know, not kidding. There's guys grinding and sparks flying everywhere and cranes and all of that stuff.
+[Speaker 1] And
+[Speaker 1] actually I think I have an image.
+[Speaker 1] This is what it looked like. And we were building these deep underground dark matter detectors. And I'll spare you all the details on it. If want to talk to me about it later, go ahead. But suffice
+[Speaker 1] to say that the
+[Speaker 1] deep learning models that we were building in order to understand the data that was produced in
+[Speaker 1] these detectors
+[Speaker 1] was very, very similar to voice data. All of the outputs from these detectors were waveforms. It was about equivalent to like 50,000 or 100,000 simultaneous voice communications from a data flow perspective.
+[Speaker 1] And we built all of this two miles underground in this crazy location. We had to set up our own networks and cooling and all sorts of stuff. So it was a really cool time.
+[Speaker 1] But what we we learned from that is how to take real world messy gross data, scale it up, build these amazing machine learning systems to understand what was going on. This was about ten years ago when we were working on this.
+[Speaker 1] And the
+[Speaker 1] the problem that we ended up having though was hey, knew all these things about how to process waveform data. But actually, that's not what got us into audio. What got us into audio was we thought, man, this is so cool what we get to do. We're like working in this weird place, like five people underground, etcetera. We're like, where's the documentary crew?
+[Speaker 1] That should be documenting what's happening here. And there wasn't one and we weren't going to be one either. We weren't gonna walk around with a camera, etcetera. See cameras walking around today. Would have been great. But
+[Speaker 1] but instead we built little devices that were just like a Raspberry Pi with a microphone, a battery, etcetera, and we just made backup copies of our lives. Know, we just thought it was too cool to like forget basically.
+[Speaker 1] And so we ended up with
+[Speaker 1] thousand over a thousand hours of data from that in this just weird scenario.
+[Speaker 1] And we we knew that deep learning works in these in this waveform scenario and so we just assumed that are other people out there in the world. We're we're like just some physicists in the hole in the ground. We're like, hey, all the speech people are probably working on end to end deep learning to understand what's inside audio. So we went out and contacted Google,
+[Speaker 1] Microsoft, and actually had independent meetings with them and said, hey, we'll give you this weird, like, thousand hour data set of, like, scientists talking underground. We thought they would be interested. Like, I now know they would not have been.
+[Speaker 1] But, but I was like, in in exchange, can you give us access to the end to end deep learning systems that you're surely building? And, like, the response that I got was like like, that's cute, kid.
+[Speaker 1] Know?
+[Speaker 1] End to end deep learning will never work for conversations.
+[Speaker 1] Language is too complicated. You know? And we're just like,
+[Speaker 1] I think these people have no idea what's about to happen. And so that's what gave us the confidence, you know, to to start Deepgram and just say, alright, we are gonna go start a company. We're gonna build that. We're gonna go live the, like, monk life, you know, of, like, just rebuilding the entire voice stack from an end to end deep learning perspective. And then we started with search and to search through that audio. And I'll tell you just briefly,
+[Speaker 1] search was not like, it was a cool thing to build, and we were kinda trying to go to the last stage
+[Speaker 1] and just say, why do you need speech to text? Why do you need text to speech? What don't you just need embeddings? You know? So it's essentially
+[Speaker 1] what everybody got familiar with over the last few years, where there was embeddings and fuzzy search,
+[Speaker 1] like pinecone and that type of thing. So we did that for audio ten years ago. We went out to people and said, hey, do you guys what do you think? And they're like, that's neat. That's cool. That's awesome.
+[Speaker 1] And,
+[Speaker 1] as a founder, that's not what you wanna hear. You wanna hear, where do I write the check? You know? You wanna hear, like, can I get that today? Can I buy it? And that was not what we saw. And everybody was asking for speech to text. And so what we did was focus on on that. We built
+[Speaker 1] this
+[Speaker 1] search from an embedding perspective initially.
+[Speaker 1] But then we said, no, you gotta you gotta focus on speech to text if you wanna get to this, to passing the audio touring test. I'll define that in a second. But
+[Speaker 1] So where do we start? We started with that. We started with speech to text and
+[Speaker 1] Let's see. Yep. And it's not just speech to text. Like we started with, you gotta get the accuracy right. And so for I I think most people in this room understand like if you don't have an accurate speech to text, it doesn't matter if it's fast. It doesn't matter if it's cheap. It doesn't matter. Whatever. It has to be accurate. Right? So you gotta start with accuracy first. And so this is what we focused on. And there's actually a lot of pioneers in this area. And again, we're kinda talking ten years ago. Baidu was actually the first to put together a close to end to end deep learning model. It wasn't quite that actually. They had a they had a they tacked on, like,
+[Speaker 1] an n gram language model at the end. So it wasn't truly end to end. Google got close with a few things, but again, not an end to end deep learning platform.
+[Speaker 1] And then that's what we focused on at Deepgram is building that. So during those first few years of Deepgram, we didn't really release a product. We built all this technology from from the ground up and
+[Speaker 1] patented some of it, etcetera. We're kind of secretive about what we do. I I think it's kind of important in the voice space. But
+[Speaker 1] in all of these, like these patents that we have are, if you look at the data on them, you're like, well, that's like kind of recent. Well, it took like years to to get them verified and everything. That's that's the situation. But so like we were the first to bring transformers to ASR and scale them. We were the first to just do end to end deep learning for kind of all of voice, like classification,
+[Speaker 1] etcetera, that type of thing. But our first major product was speech to text.
+[Speaker 1] And one thing that we focused on is you've got to get the price down. Because if you think about
+[Speaker 1] all of the different systems that you need for making
+[Speaker 1] a voice agent and passing this audio Turing test, which I would define as being able to have a conversation for five minutes with a voice agent and like really not be able to tell that it's not a human. I think the five minutes is important because you can be tricked for like one turn or five turns or something like that. But you know, you really need to kind of dig in. And
+[Speaker 1] but if you want to like passing that test is one thing, but doing it at scale and kind of
+[Speaker 1] making it actually valuable to businesses is is a totally different thing. It has to hit a certain price point.
+[Speaker 1] It has to hit
+[Speaker 1] a certain reliability
+[Speaker 1] point and
+[Speaker 1] and trust and be able to run on prem and all sorts of things. And so this is what we focused on when we were releasing the product and set the price. Like it's actually kind of funny. Investors ask me like, what about price pressure from the hyperscalers? I'm like, woah, woah, woah. We're the ones who set the price at that that level because that's what is needed in order to enable voice agents at massive scale. So drop the price 10 x, increase the usage a thousand x, basically.
+[Speaker 1] So so we focused on that. But initially, it wasn't
+[Speaker 1] it wasn't
+[Speaker 1] well, actually, I wanna comment on, over time,
+[Speaker 1] the datasets that we've used. So initially, those models were only trained on like a thousand hours or, you know, maybe ten thousand hours. Now they're trained on tens of millions of hours. And the accuracy has, dropped drastically from probably around 30 word error rate in those days to now like 5% for general data and as low as like 1% for adapted models and custom models.
+[Speaker 1] So and this is what the, you know, if if you're not familiar with Deepgram's
+[Speaker 1] Nova three models, accuracy is really good.
+[Speaker 1] But yeah, so
+[Speaker 1] is that it? Is that just accuracy? That's all you need?
+[Speaker 1] No, right? You need low latency too. And so let's talk about the picture of the world here,
+[Speaker 1] which is back in those days, 2018, 2019, etcetera.
+[Speaker 1] If you could cobble together a system, you'd be lucky for each part of that system to have like one and a half second latency.
+[Speaker 1] Your speech to text, some kind of chatbot LLM text to text thing that you're putting together, and then finally
+[Speaker 1] your text to speech generation. And so it might take five seconds, ten seconds to do a turn or something like that. And we're like, this this cannot stand. In order for
+[Speaker 1] voice agents to become real, in order to pass that audio touring test, you have to knock down the latency.
+[Speaker 1] And this is something we focus on at Deepgram deeply. And
+[Speaker 1] for speech to text, yes, we worked on it for the other products that we that we have. This is something that we focus on. If it if it can't scale, why why bother releasing it?
+[Speaker 1] And so so we hit that. And this is great, but we just had some talks and chats yesterday with a bunch of people. I think a lot of people would kind of declare latency is solved now for not
+[Speaker 1] all of it, but it's in a pretty good spot.
+[Speaker 1] That's cool. And a lot of people worked on that.
+[Speaker 1] But now, what's next? Okay, if you want to make a voice agent, you have to have a high quality voice. Right? So
+[Speaker 1] labeled this as like 2022 to now because there's a whole bunch of progress during that time. But it actually goes all the way back to 2016.
+[Speaker 1] And this is when Google released WaveNet. So if folks aren't familiar with this history oh, actually, by the way, like some alternative titles for this talk is like Old Man Yells at the Clouds or
+[Speaker 1] A Brief History of Audio
+[Speaker 1] AI or like, you you know, you whippersnappers don't really know or whatever. Anyway. But but like, but Google had WaveNet, you know, all the way back in 2016.
+[Speaker 1] And there it was an obvious good demonstration
+[Speaker 1] of what what TTS could be. And I think I have a a file here that I can play for you to listen to.
+[Speaker 2] The pear shaped fruit with leathery skin, smooth edible flesh and a large stone.
+[Speaker 1] So it's talking about an avocado.
+[Speaker 1] But
+[Speaker 1] but that was 2016,
+[Speaker 1] you know. And so people think like robotic okay. I know it's a little robotic and whatnot. But like, at the time it was like, holy shit. This is like like it's clear that TTS is quite it kinda gonna be easier than perception. It's clear, all of that. Right? And and then other, you know, companies in like 2022 to now like really jumped on that and made voice quality really good.
+[Speaker 1] This was also generated by WaveNet
+[Speaker 1] in 2016.
+[Speaker 1] So like, it was just clear from scientists'
+[Speaker 1] perspective like, okay, okay, the generative part is actually kinda solved. The the voice generative part is actually kinda solved. You know, we'll work on that when the other missing piece is solved. So so I'll I'll like, I would just declare at this point in time, like, okay, the voice, you know, voice quality is, like, solved. And this is when Deepgram built Aura two, which is our text to speech engine that you can try now in VAPI. You can try in a lot of different, platforms or directly from Deepgram.
+[Speaker 1] But, it's low latency. It's, it can be run on prem, has lots of voices, etcetera. And we're scaling up the language support and everything. So, our research team focused on that, built a new architecture from scratch that's super reliable but also expressive.
+[Speaker 1] And we did that like in the last couple years.
+[Speaker 1] But the
+[Speaker 1] And yeah, here's a Here's some stats on for like a conversational, like kind of b to b use case. Blinded
+[Speaker 1] studies show that like Ora two is doing really well from a naturalness
+[Speaker 1] perspective.
+[Speaker 1] But you
+[Speaker 1] know, does that solve everything? You have speech to text. You have a great voice. We all know.
+[Speaker 1] No, it doesn't. Right?
+[Speaker 1] There's a there's another big missing piece here, which we could call LMs. We could call text to text. We could call thinking. We could call reasoning. We could call rag system. We can call whatever. I'm just calling it thinking, you know.
+[Speaker 1] But that needed to be solved too. And they all kinda like the big voice quality boom happened at the same time as the thinking boom, basically because the thinking boom drove the voice quality boom.
+[Speaker 1] Because now you this middle piece that is solving
+[Speaker 1] this problem built by OpenAI, Anthropic, all these folks.
+[Speaker 1] But you have this middle thinking piece that solves this problem,
+[Speaker 1] that was like the last, last piece of the puzzle. We all know it's not actually the last piece, but it's like the last piece to a minimal puzzle, you know, that gets you going with voice agents.
+[Speaker 1] And that's when things like really started to kick off. Right? You And got a few folks like building then early. You know, this is like when when Vapi really started to take off as a company and
+[Speaker 1] and lots lots of different companies in the last few years. And
+[Speaker 1] I I would I would say,
+[Speaker 1] you know, it's like a clear dawn of a new era. And
+[Speaker 1] Jordan, you know, was hyping that up. I think it's not actually hype. It's like this is something that's turning on. It's never turning off again. It's like electricity. It's like cars. It's like whatever. It's a whole new thing that is that is totally real, totally gonna scale and like gonna be a trillion dollar market or more.
+[Speaker 1] And and yeah. Yeah. We're we're all just gonna have to figure out how to deploy it as fast as we can to increase the productivity of the world. But Scott, your pedicure appointment is scheduled for Saturday at Oh, no. 2PM.
+[Speaker 1] My my voice agent's trying to talk to me right now.
+[Speaker 1] But yeah, these are these are the types of experiences, you know, that everybody knows are like super easy to do now.
+[Speaker 1] But but yeah, are we done? You know, the theme of the talk.
+[Speaker 1] Know, are we done yet? No, we're not. Right? Because if you you get a good voice, you get a good speech to text, you get, you know, you you put the thinking in place, etcetera. Are there still problems? Anybody wanna yell at any problems? Like interruptions?
+[Speaker 1] You know,
+[Speaker 1] latency, you know. Like there's a trade off between interruptions and latency.
+[Speaker 1] And so
+[Speaker 1] so I'm here to announce
+[Speaker 1] a new model, some new some new products from Deepgram,
+[Speaker 1] which is, voice activity detection. Oh, ah. Okay.
+[Speaker 1] End of turn. Oh, ah. Okay. And streaming speech to text. And you already have that? Yeah. Well, actually, this is the model that's built from the ground up for streaming speech to text, which is something we've been working on for about two and a half years. But again,
+[Speaker 1] Deepgram,
+[Speaker 1] the way we think about it is we're going do it once. We're going to do it right. It's going be fully streaming bidirectional. It's going to run on prem. It's going to
+[Speaker 1] have all the qualities that you want. And it's going to beat our other models in accuracy as well. And so
+[Speaker 1] so we're we're talking about that today. But I'll
+[Speaker 1] I'll do an old Steve Jobs cliche, which is it's a voice activity detection. It's an end of turn. It's streaming speech to text.
+[Speaker 1] It's voice activity detection. End of turn. It's streaming speech to text. Actually, no, it's not. It's one product. It's Deepgram Flux.
+[Speaker 1] And so you can Thanks.
+[Speaker 1] And so yes, you can use this in place of your speech to text if you want, but there's actually more, you know, to the model. And so I'll talk about
+[Speaker 1] what some early some early users, the feedback that they have on Fluxed. Also talk some numbers.
+[Speaker 1] And so
+[Speaker 3] let's see let's see if we can get this video playing too. Ever feel like talking to AI is harder than talking to a human? It's either constantly interrupting you. Hi. My six digit medical ID number is 341.
+[Speaker 3] Please share the remaining three digits of your medical ID number. Or it takes forever to reply. My six digit medical ID number is 341246.
+[Speaker 3] I'm glad you reached out. I can't access or store personal medical ID numbers. That's why Deepgram built Flux. Flux goes beyond ASR. It's the world's first conversational speech recognition model. My six digit medical ID number is
+[Speaker 3] 341246.
+[Speaker 2] Sure. I'm here to help with any questions about medications or anything else you might need. Yeah. Is my prescription for doxycycline ready for pickup? Yes. Your prescription for doxycycline is ready for pickup.
+[Speaker 3] Interruptions. If you're building a voice agent, make sure it's powered by Flash.
+[Speaker 1] Alright. Thank thank you, Jose. He's in the he he's here today.
+[Speaker 1] He he has a
+[Speaker 1] a he's got a robot dog out. There he is. He has a hat on. But he's got a robot dog out there. Thanks, Jose, for making that video at kinda last minute too. So good job. But,
+[Speaker 1] we actually pushed up the launch, of Flux so that we could launch it here at Vapicon. So thanks to the Deepgram team for doing that. Yeah.
+[Speaker 1] So
+[Speaker 1] flux solves what I would call the big challenge with voice agents right now is that interruption sort of latency trade off. And
+[Speaker 1] there's there's,
+[Speaker 1] you know, it's kind of, it's kind of the big thing that's in the in the way right now for many use cases.
+[Speaker 1] I wanted to talk about
+[Speaker 1] what the numbers look like. And then also, like, by the way, you're gonna have a chance to try Flux at our booth that's right outside the door.
+[Speaker 1] You'll be able to experience
+[Speaker 1] it in real time. And actually,
+[Speaker 1] the quotes from folks who have been using it are like, it's insane. Like, the latency is super low for the new for tokens to come in. The update is way faster than Nova three if you if you've used if you've used Nova three. But then this this end of turn detection
+[Speaker 1] is kind of a game changer. But I want to
+[Speaker 1] give give credit to the folks who have worked in the last year on getting end of turn right. Everybody's had to, like, kind of build and and figure this out. We were kinda sitting on our hands while we built this model and just kinda like, ugh, the model's not ready yet. Model's not ready yet. And then now it's it's ready to release. But, this is what the world looked like before,
+[Speaker 1] Flux.
+[Speaker 1] And higher is better. You know, I'll just give you some guidance here. The higher is better.
+[Speaker 1] Like you want your end of turn accuracy to be high. Okay? But one of the trade offs here is latency. So like you want you want the the the confidence to be extremely high, but you want it to be extremely high really quickly as well so that you can get back quickly.
+[Speaker 1] And so if the farther left you go and the farther up you go, like the better the better it is. And so this is the performance
+[Speaker 1] of Flux.
+[Speaker 1] It's it's it's like, yeah, it's a drastic pushing of the frontier.
+[Speaker 1] And,
+[Speaker 1] I know a a plot doesn't really quite give the feel, so like go try it out, you know,
+[Speaker 1] which is that we It's a little hard to understand
+[Speaker 1] how much does something like Flux or other models affect the voice agent quality?
+[Speaker 1] So we built a voice agent quality index, which essentially looks at latency, interruption rate, response coverage, etcetera, and just folds it all down into one number.
+[Speaker 1] We call this VAQI
+[Speaker 1] and Coval I don't know if Brooke's here, but hey, how's it going?
+[Speaker 1] But, you know, great QA company for voice a for voice agents. If you don't know them, Coval, work with them. But, you know, we got we got got some great feedback on this as well
+[Speaker 1] from a, you know, from a from a benchmark perspective.
+[Speaker 1] And so if you use Flux in a voice agent versus versus other systems that are out there, it scores really high. I mean, so again, you kinda have to take our like, you don't you don't have to take our word for it on the VAQI. Can look at how it's calculated. There's a blog post, etcetera. But you know, it weighs all of those options. And so when you when you build a voice agent with Flux, like, really helps out.
+[Speaker 1] Yeah. And we have a lot of great launch partners for this. So so today, can use Flux on Jambones, LiveKit, Vappy, Pipecat, Cloudflare.
+[Speaker 1] You can you can do your testing with Coval. And then we have some early customers that tried it out and gave us a lot of product feedback, so I listed them as well. So so yeah, like go like sign up, you know. Go go
+[Speaker 1] go hit those services, know. Go talk to the founders that are here and the people that are working there because you'll be able to use Flux in it today. You'll be able to select it from a drop down or you know, that type of thing.
+[Speaker 1] Yeah. And here are some of the quotes. So, you know, Jordan has some good things to say about it that, you know, solves one of the hardest challenges.
+[Speaker 1] Dane from Cloudflare is a great partner,
+[Speaker 1] you know, represents a great next evolution.
+[Speaker 1] I like this phrasing that's a next evolution because like there's still more to go and we'll talk about that in just one minute. But but yeah, thanks
+[Speaker 1] thanks everybody for testing this out and
+[Speaker 1] giving feedback on the model.
+[Speaker 1] So final thing to talk about with Flux is that we're gonna offer it for free for all of October.
+[Speaker 1] So Yeah.
+[Speaker 1] So it it's a new, you know, it's a new type of model that I know it takes a little bit of like
+[Speaker 1] thinking about how you're gonna utilize it. Am I am I gonna keep my VAD still? Am I gonna keep my other end of turn detection? I I wanna make it easier for you to, like, try it. So, like, who cares? Just use it for free, up to 50 concurrent connections, which is a lot.
+[Speaker 1] And if you need over 50 concurrent connections, just talk to our team and add it to your contract or whatever it is because it's it's production ready. It's it's it's ready to be used at scale.
+[Speaker 1] And also, you'll be able to do that with support through any of the orchestration platforms like like those that are listed. So you can you can just use it through there as well, all with that same, free situation.
+[Speaker 1] But you know, are we done yet?
+[Speaker 1] No.
+[Speaker 1] Have we reached the summit? Have we gotten to that audio touring test? Not yet. We're closer. We're walking up the mountain.
+[Speaker 1] And
+[Speaker 1] what what's
+[Speaker 1] happening here?
+[Speaker 1] What's standing in the way, basically? I would say one of the next big hurdles is context.
+[Speaker 1] You could also think about like what Jordan said, like memory. You know, they're all part of this context, basically.
+[Speaker 1] And what I would say is if you look at the words on the screen, hello does not equal hello, and it's kind of a stupid statement. But like in text land, those do equal each other. But in voice land, they don't. You know, there's tons of different voices say things different ways and it's just an easy example. Hello. Hello? Hello. Hello. Hello. Hello. Hello. Hello. So
+[Speaker 1] just that simple word, you know. The way it's said tells you a lot about what is going on. The acoustic environment that they're in tells you a lot about what's going on. And so I think the next big frontier is figuring out context.
+[Speaker 1] So cool, like
+[Speaker 1] the the, you know, voice quality, latency,
+[Speaker 1] you know, interruptions, etcetera. They're, you know, they're getting really well handled. Right? Well, there's more to go. It's you've gotta get context. Right?
+[Speaker 1] And so this is what why we built, Neuralplex at Deepgram. So I'm not I'm not launching this as a product today, but I'm just telling you this is a way to think about how to solve that context problem,
+[Speaker 1] that works for b to b, that works for scale, that is controllable, that is inspectable, that is debuggable, etcetera. We've written a white paper about it. You can you can go check it out. We have a we have an open source model in there for the, like, text to text LLM portion.
+[Speaker 1] It it'll be a model that Deepgram develops that that goes in there for bidirectional streaming.
+[Speaker 1] But
+[Speaker 1] I think it's really helpful to think about what's happening in neural plex when you think about the cascaded systems that are built now for most voice agents where you have speech to text. It casts everything down into text. Right? And then you have a text to text like an LLM. It's like everything comes out as text. You know? And then for text to speech, well, text goes in, and then it finally expands it back into audio. And all this richness is gone. And so when you're thinking about it that way, you're like on the left here where every word is just a point in parameter space. But actually with with Neuroplex,
+[Speaker 1] every every word,
+[Speaker 1] there there is no just single word, but every word occupies a part of, the embedding space and and parameter space. So, you know, young, old, excited, not, etcetera, all of that information is still contained in there. And the reason to bring it up now is that Flux is like the first part of that. So Flux, you can inject context into it. It outputs more context like end of turn and that type of thing. But this architecture is going to be expanded and we'll be expanding our text to speech as well. So forthcoming announcement there around text to speech.
+[Speaker 1] And then we'll also fill in the whole system with Neuralplex and we'll work with all of our partners to support that in the orchestration layers as well.
+[Speaker 1] So yeah, with with context, you know, actually now we could
+[Speaker 1] it's my prediction that we'll be able to pass the audio touring test at least in a b to b use case in the next year, in an arbitrary use cases like in the next two years.
+[Speaker 1] But are we done yet? No.
+[Speaker 1] This still needs to scale because like a science experiment is cool and everything,
+[Speaker 1] but the
+[Speaker 1] it needs to be shipped to a billion interactions that happen every day, like the products that all of you are building, etcetera. And the way I think about going up this this mountain
+[Speaker 1] is,
+[Speaker 1] you know, you're the heroes. You're the ones that are building all of it and and going there and doing that. And Deepgram and other companies here are playing their part as like Sherpas that are helping
+[Speaker 1] everybody get up the mountain. And
+[Speaker 1] how we think about that is just our Deepgram the the Deepgram enterprise runtime, just this runtime where,
+[Speaker 1] it's not just models. Okay? So I'm releasing a Flex model today, but actually that runs in a runtime
+[Speaker 1] that is extremely scalable. It's it, you know, distributed across the world with our partners, etcetera. It gives you super low latency, gives you super low reliability. If you need a hybrid system where you run it in your VPC or whatever, you can totally do that. That's all part of the Deepgram runtime, and you can use that, with all the with all the partners here. So I look forward to, you know, partnering with everybody on that. And if you wanna follow what we're doing, you can check us out on X.
+[Speaker 1] You can message me if you want. You know, connect with me on LinkedIn.
+[Speaker 1] We've got a great Discord server where you can where you can check us out.
+[Speaker 1] We'd love to do co marketing with our with our partners. You can see we have talked
+[Speaker 1] about a bunch of them today in this talk. But let's do billboards together. Let's do events together.
+[Speaker 1] We have a Yeah, let's do it. So thanks everybody. I appreciate it. And we'll end it there.

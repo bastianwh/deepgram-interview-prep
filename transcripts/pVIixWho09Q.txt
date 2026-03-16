@@ -1,0 +1,57 @@
+Title: MontyTV Interview with Scott Stephenson, Co-Founder & CEO, Deepgram | Presented by AWS Startups
+
+[Speaker 0] Welcome to Monty TV. I'm Nikayo Yang, and this is interviews with AWS startups.
+[Speaker 0] Joining me today is Scott Stephenson,
+[Speaker 0] CEO and founder of Deepgram.
+[Speaker 0] Thanks for joining us today, Scott. It's great to be here. So, Scott, you have
+[Speaker 0] a fascinating background as a particle physicist turned entrepreneur
+[Speaker 0] and founder.
+[Speaker 0] Tell us a little bit about yourself, your background, and how you got to where you are today. I have a PhD in particle physics. I built deep underground dark matter detectors.
+[Speaker 1] So think like a James Bond layer two miles underground
+[Speaker 1] with the yellow railing and the cranes and the grinding sparks and that kind of thing. This is what we did. And what we were doing is looking for dark matter by building these terrestrial detectors.
+[Speaker 1] And the technology
+[Speaker 1] and just sort of ideas that we developed in that search
+[Speaker 1] are actually very applicable to audio. So what we what we noticed is that end to end deep learning through a data driven process,
+[Speaker 1] would be great for understanding
+[Speaker 1] large scale,
+[Speaker 1] human conversation
+[Speaker 1] and powering AI agents and, you know, voice agents into the future. Now we started Deepgram nine years ago, so we had to start from the basics, you know.
+[Speaker 1] So we first started with speech to text and released that as a product. And then now we offer speech to text, text to speech, speech to speech, and and a whole suite of products on our platform. Let's hone in on your usage of AI to accomplish these objectives.
+[Speaker 0] What are the unique problems you are solving for customers and how are you applying AI
+[Speaker 0] to these solutions?
+[Speaker 1] Yeah. So I like to think of this like what can a human do? So humans can listen, we can think, we can understand what's happening, we can formulate a response and then we can give that response and that response could be speaking,
+[Speaker 1] it could be doing something, it could be writing something, that type of thing. And when you put it all together, this is what an AI agent is. And there can be voice agents, there could be text agents, there could be agents that do your taxes.
+[Speaker 1] But, what we deal with at Deepgram is the is speaking, is voice, is human voice. So think of call center use cases. So if you
+[Speaker 1] if you want to call in and schedule an appointment with your dentist, you might not be calling a human on the other side anymore. You might be calling a machine, but having a polite conversation with them where they tell you the, available appointments and then you set the appointment. Or maybe you're driving up to a drive through to get a quick bite to eat before work. And instead of a human being on the other side of that conversation, they might be listening in, but it'll actually be an agent, a voice agent that's doing that conversation. And so, for instance, like Jack in the Box uses Deepgram in order to do that. And where are you at in your customer journey?
+[Speaker 1] We have over 400
+[Speaker 1] contracted
+[Speaker 1] enterprise customers,
+[Speaker 1] over a thousand
+[Speaker 1] app AI applications that utilize Deepgram
+[Speaker 1] at scale in order to power their voice interactions.
+[Speaker 1] And so, you know, we're nine years old as a company. We first released our product at scale about five or six years ago.
+[Speaker 1] And now we are
+[Speaker 1] we are a default piece of the voice stack that
+[Speaker 1] many of the voice products that people see today that are released, Deepgram is usually in there somewhere powering it. What are some of the next key or significant milestones for you and for the company?
+[Speaker 1] There's there's a lot of success in the AI market right now and there are a lot of successful companies in the AI market.
+[Speaker 1] But this market is just getting started. It's really the beginning.
+[Speaker 1] 10 x, a 100 x, a thousand x growth is totally possible.
+[Speaker 1] And for us, we want to
+[Speaker 1] stay the leaders in speech to text, become the leaders in text to speech for real time enterprise use cases,
+[Speaker 1] release speech to text agents at massive scale. And then what this does is disrupt the labor market, but then increase the productivity of the world. And that's our ultimate goal as a company, is to increase the productivity of the world. And so in the future, then you think about, you know, growing growing larger as a company, possibly going public,
+[Speaker 1] that type of thing. So,
+[Speaker 1] yeah, we want to enable enterprise use cases and our partners like AWS and others
+[Speaker 1] in order to scale massively in this new
+[Speaker 1] new voice AI area that just in the last year or two is waking up. But now it's turning on and it's never going to turn off again into the future. We're here at the Montgomery Summit,
+[Speaker 0] one of the largest technology
+[Speaker 0] investor summits and conferences in North America.
+[Speaker 0] How has your experience been so far?
+[Speaker 1] It's been amazing. Actually, this is my first time at the summit,
+[Speaker 1] and I've I've met investors here that are already investors in Deepgram. And I like, oh, I didn't know you were gonna be here. I met,
+[Speaker 1] you know, the the setup here with getting
+[Speaker 1] sort of
+[Speaker 1] quick quick meetings in place to meet new investors. That has been really amazing. I've I've
+[Speaker 1] met met investors from across the the spectrum. And so many of them are interested in voice AI, that's really great to see.
+[Speaker 1] And I actually am just looking forward to the programming too. Know, we're only halfway through the first day.
+[Speaker 1] I'm looking forward to tomorrow and
+[Speaker 1] seeing what everybody has to say there too.
